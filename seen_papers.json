@@ -12820,5 +12820,81 @@
       "surface",
       "dft"
     ]
+  },
+  "s2:0225d6b06604f285ac5685b89ab1f382fb339f50": {
+    "title": "Research on Data-Driven Modeling of Solid Rocket Motor Plume Temperature Distribution with Physics Guidance",
+    "date_seen": "2026-11-29",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:caf8b5132f6410eb2419ab115cd8f4831b587612": {
+    "title": "Molecular modeling of bIm-substituted mixed-linker ZIFs for H2 separation: a GCMC and MD study",
+    "date_seen": "2026-11-29",
+    "tags": [
+      "constant-potential",
+      "surface"
+    ]
+  },
+  "s2:3d31889129df40e331f458830cdeb313af34d352": {
+    "title": "Stability and Transferability of Machine Learning Force Fields for Molecular Dynamics Applications",
+    "date_seen": "2026-11-29",
+    "tags": [
+      "MLFF"
+    ]
+  },
+  "s2:3db2bcd72f83e1532a8b318508dce484fa43bfcb": {
+    "title": "Inferring Parameters and Reconstruction of Two-Dimensional Turbulent Flows with Physics-Informed Neural Networks",
+    "date_seen": "2026-11-29",
+    "tags": [
+      "electrochemistry",
+      "generative"
+    ]
+  },
+  "s2:3db6ec823a29d80d23cb195c8223fc01161fc469": {
+    "title": "Grappa – a machine learned molecular mechanics force field",
+    "date_seen": "2026-11-29",
+    "tags": [
+      "general"
+    ]
+  },
+  "s2:3ddd6939399a8cf798932fc782e89ed3789b464e": {
+    "title": "Uncertainty Based Machine Learning-DFT Hybrid Framework for Accelerating Geometry Optimization.",
+    "date_seen": "2026-11-29",
+    "tags": [
+      "surface",
+      "dft",
+      "active-learning"
+    ]
+  },
+  "s2:3f0ffcedb2e3601a01e7c5d866d88e38f2c808c2": {
+    "title": "The Future of Aerial Communications: A Survey of IRS-Enhanced UAV Communication Technologies",
+    "date_seen": "2026-11-29",
+    "tags": [
+      "electrochemistry",
+      "surface"
+    ]
+  },
+  "s2:3f5de2a2e59e1deae72d42a525e06376d74c8679": {
+    "title": "Segregation of Phosphorus and Silicon at the Grain Boundary in Bcc Iron via Machine-Learned Force Fields",
+    "date_seen": "2026-11-29",
+    "tags": [
+      "general"
+    ]
+  },
+  "s2:3f99c6ce5fc2ee4ebffa37c3308fb08c41bebbb2": {
+    "title": "Cloudy with a chance of uncertainty: autoconversion rates forecasting via evidential regression from satellite data",
+    "date_seen": "2026-11-29",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:3ffd36153f57ec4f2c8480c12c7a00fe372302bf": {
+    "title": "Development of a Machine Learning Model for Quantifying SEM Images of Electrode Materials Based on AFM Topography Image",
+    "date_seen": "2026-11-29",
+    "tags": [
+      "electrochemistry",
+      "surface"
+    ]
   }
 }
