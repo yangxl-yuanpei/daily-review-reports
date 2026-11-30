@@ -12896,5 +12896,82 @@
       "electrochemistry",
       "surface"
     ]
+  },
+  "s2:4b19fd5cc1b88eefceddd3a1113d0065f7242520": {
+    "title": "A Review of Computational and Artificial Intelligence-Based Approaches for Tensegrity Structure Classification and Form-Finding",
+    "date_seen": "2026-11-30",
+    "tags": [
+      "general"
+    ]
+  },
+  "s2:01f6283c0e9d47f6a54494bbcdaaabe13beb2875": {
+    "title": "Visualization and Deep Learning Approaches for Malware Analysis",
+    "date_seen": "2026-11-30",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:402490744e310c4da6c270b93426610ca59244d7": {
+    "title": "Elucidating the Nature of $\\pi$-hydrogen Bonding in Liquid Water and Ammonia",
+    "date_seen": "2026-11-30",
+    "tags": [
+      "electrochemistry",
+      "surface"
+    ]
+  },
+  "s2:4038783507dcea872aef0ece79c918e05d229cf1": {
+    "title": "BoostMD: Accelerating molecular sampling by leveraging ML force field features from previous time-steps",
+    "date_seen": "2026-11-30",
+    "tags": [
+      "MLFF",
+      "catalysis"
+    ]
+  },
+  "s2:40756c4b0f5a81254a4064c8a95801a1047c9e49": {
+    "title": "Significant Impact of Defect Fluctuation on Charge Dynamics in CsPbI3: A Study Combining Machine Learning with Quantum Dynamics.",
+    "date_seen": "2026-11-30",
+    "tags": [
+      "electrochemistry",
+      "MLFF"
+    ]
+  },
+  "s2:42d7b753b64b1c85c8bce16c5f47eaa0f30a44c6": {
+    "title": "Evaluating the role of big data analytics in enhancing accuracy and efficiency in accounting: A critical review",
+    "date_seen": "2026-11-30",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:43d811ef06aec728f89b23aca22e09f62b636c80": {
+    "title": "Enhancing Accuracy and Feature Insights in Hydration Free Energy Predictions for Small Molecules with Machine Learning",
+    "date_seen": "2026-11-30",
+    "tags": [
+      "surface"
+    ]
+  },
+  "s2:445034417bea463ba2804897e39428ca25edf7ba": {
+    "title": "Define, refined and re-defined concepts of quantum machine learning : A review",
+    "date_seen": "2026-11-30",
+    "tags": [
+      "general"
+    ]
+  },
+  "s2:448cca88fdf0f1984d79d8e2207d2ca949bc8ad0": {
+    "title": "Overcoming systematic softening in universal machine learning interatomic potentials by fine-tuning",
+    "date_seen": "2026-11-30",
+    "tags": [
+      "electrochemistry",
+      "MLFF",
+      "surface"
+    ]
+  },
+  "s2:4565d49cef5bf050d949da3d86e5813414b92700": {
+    "title": "Modeling Many-Body Interactions in Water with Gaussian Process Regression",
+    "date_seen": "2026-11-30",
+    "tags": [
+      "electrochemistry",
+      "MLFF",
+      "surface"
+    ]
   }
 }
