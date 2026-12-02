@@ -12973,5 +12973,85 @@
       "MLFF",
       "surface"
     ]
+  },
+  "s2:1bd6c23d931ae6976c084511fe40c4f7ab363362": {
+    "title": "Conductive hydrogel fiber with sustained softness as biomimetic matrix and electromagnetic induction microcoil for wireless electrical stimulation to promote neural regeneration.",
+    "date_seen": "2026-12-03",
+    "tags": [
+      "surface",
+      "generative"
+    ]
+  },
+  "s2:23671f98947332bb5648e788b19a27484f35fa26": {
+    "title": "Electrostatic gap fields enable inverse design of peptides controlling biomolecular condensates",
+    "date_seen": "2026-12-03",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:806e8559d42a49617df19c02a15957848410a84d": {
+    "title": "Stimuli-responsive shape-shifting polymers for intelligent material systems and adaptive structures: challenges, performance evaluation, and future perspectives",
+    "date_seen": "2026-12-03",
+    "tags": [
+      "general"
+    ]
+  },
+  "s2:0cff83e587495659f1715558e130b658d6fb0da6": {
+    "title": "A Foundation Model for Accurate Atomistic Simulations in Drug Design",
+    "date_seen": "2026-12-03",
+    "tags": [
+      "electrochemistry",
+      "MLFF",
+      "surface"
+    ]
+  },
+  "s2:45f182d0413b956cf6c8f0e0f3c13490703cf13d": {
+    "title": "Transfer Learning for Emulating Ocean Climate Variability across $CO_2$ forcing",
+    "date_seen": "2026-12-03",
+    "tags": [
+      "surface"
+    ]
+  },
+  "s2:46f6af6e78f697742a2e153523ca279955671b18": {
+    "title": "Machine-Learned Potentials by Active Learning from Organic Crystal Structure Prediction Landscapes",
+    "date_seen": "2026-12-03",
+    "tags": [
+      "electrochemistry",
+      "MLFF",
+      "dft",
+      "active-learning",
+      "generative"
+    ]
+  },
+  "s2:47be0ea7e1ae8e945b1af35ff49e423325f28342": {
+    "title": "A Perspective on the Molecular Modeling of Electrolyte Decomposition Reactions for Solid Electrolyte Interphase Growth in Lithium‐Ion Batteries",
+    "date_seen": "2026-12-03",
+    "tags": [
+      "electrochemistry",
+      "surface",
+      "dft"
+    ]
+  },
+  "s2:485154993587d6996e1a321beb3fc79709d4e1e2": {
+    "title": "Efficient Stochastic Analysis of Landslide Post-Failure Characteristics Using Dimension Reduction Method and Machine Learning",
+    "date_seen": "2026-12-03",
+    "tags": [
+      "general"
+    ]
+  },
+  "s2:489833708d38ae564dd54436ddbb7ac92326c8e0": {
+    "title": "Coarsening of chiral domains in itinerant electron magnets: A machine learning force field approach",
+    "date_seen": "2026-12-03",
+    "tags": [
+      "electrochemistry",
+      "MLFF"
+    ]
+  },
+  "s2:490ab7473bedf7be17d7c8cef6b5b562d3c20cd4": {
+    "title": "FreeCG: Free the Design Space of Clebsch-Gordan Transform for Machine Learning Force Fields",
+    "date_seen": "2026-12-03",
+    "tags": [
+      "MLFF"
+    ]
   }
 }
