@@ -13053,5 +13053,92 @@
     "tags": [
       "MLFF"
     ]
+  },
+  "s2:323bb41873ebe0ab44c95546089f71d005f599d8": {
+    "title": "Constant Potential Electrochemistry with Multiscale Quantum Mechanical / Machine Learning Simulations",
+    "date_seen": "2026-12-04",
+    "tags": [
+      "electrochemistry",
+      "constant-potential",
+      "surface"
+    ]
+  },
+  "s2:7ead497ac2ec73acc13eae8a880cba1e351ba9b9": {
+    "title": "Improving accuracy and reliability of an electrochemical impedance spectroscopy aptamer-based biosensor",
+    "date_seen": "2026-12-04",
+    "tags": [
+      "electrochemistry",
+      "surface"
+    ]
+  },
+  "s2:9f71fc9ad953cef1ee74c44d16d5ee41cfa6cc5d": {
+    "title": "S.O.S: Shape, orientation, and size tune solvation in electrocatalysis.",
+    "date_seen": "2026-12-04",
+    "tags": [
+      "electrochemistry",
+      "catalysis",
+      "constant-potential",
+      "surface"
+    ]
+  },
+  "s2:a4b02cbe85b4db171ed69186d24c985cfe155af3": {
+    "title": "Electrochemical Urea Production over Diatomic Fe-Ni Catalyst: a Mechanism for C-N Coupling.",
+    "date_seen": "2026-12-04",
+    "tags": [
+      "electrochemistry",
+      "catalysis",
+      "surface",
+      "dft"
+    ]
+  },
+  "s2:a4cc9b0bb7315ddcc4dfcc6e1e5343966242c7f2": {
+    "title": "Bridging colloidal and electrochemical syntheses of metal nanocrystals with seeded electrodeposition for tracking single nanocrystal growth.",
+    "date_seen": "2026-12-04",
+    "tags": [
+      "electrochemistry",
+      "constant-potential"
+    ]
+  },
+  "s2:a5c6793d230834048a2d0878c53cd503bf7ec3fc": {
+    "title": "Efficient Electrochemical Lead Detection by a Histidine-Grafted Metal-Organic Framework MOF-808 Electrode Material.",
+    "date_seen": "2026-12-04",
+    "tags": [
+      "electrochemistry",
+      "surface"
+    ]
+  },
+  "s2:b2fa1510d530fe9c1c3e4b29b079dcacde917226": {
+    "title": "Learning-Based Fast Charging of Li-Ion Batteries",
+    "date_seen": "2026-12-04",
+    "tags": [
+      "electrochemistry",
+      "surface"
+    ]
+  },
+  "s2:bded271714768f92c1405057b5c13290bc4b7648": {
+    "title": "Electrochemistry of Zirconium in Molten Chloride for Processing Fuel Debris",
+    "date_seen": "2026-12-04",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:c810f2478c007ce8c76ee682f708e5d1bd37a381": {
+    "title": "Long-range electrostatic effects from intramolecular Lewis acid binding influence the redox properties of cobalt–porphyrin complexes",
+    "date_seen": "2026-12-04",
+    "tags": [
+      "electrochemistry",
+      "catalysis",
+      "dft"
+    ]
+  },
+  "s2:c851f10313fc9e4d6c5cacf03585208d6e0ff227": {
+    "title": "Electrodeposition of Ag-Au Alloys and Design of Nanoporous Gold with Controlled Porosity",
+    "date_seen": "2026-12-04",
+    "tags": [
+      "electrochemistry",
+      "catalysis",
+      "constant-potential",
+      "surface"
+    ]
   }
 }
