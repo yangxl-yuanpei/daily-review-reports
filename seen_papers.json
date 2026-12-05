@@ -13140,5 +13140,80 @@
       "constant-potential",
       "surface"
     ]
+  },
+  "s2:3ea4431487f1118391492034f602a9011d63895b": {
+    "title": "Graph neural network-based prediction of atomic charges and optimization of Lennard–Jones parameters for organic molecular crystals",
+    "date_seen": "2026-12-05",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:4e1ef6b87684b4c6fe648d54bc2a35b768766c8e": {
+    "title": "Deep Learning for Human Activity Recognition with Plantar Pressure and Movement Data from an Instrumented Smart Sock System",
+    "date_seen": "2026-12-05",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:540a879d44ee7df7df21f2b20fd2cba3fc2fe39d": {
+    "title": "Inverse process design for microstructure engineering in FePt-X nanocomposite thin films: phase-field simulations and machine learning",
+    "date_seen": "2026-12-05",
+    "tags": [
+      "electrochemistry",
+      "active-learning"
+    ]
+  },
+  "s2:799dfb6385d35b665c9525d65b5feb8aa14dc7a9": {
+    "title": "Molecular dynamics simulations from fundamental principles to emerging applications",
+    "date_seen": "2026-12-05",
+    "tags": [
+      "generative"
+    ]
+  },
+  "s2:7acae73edb273e14f648a183377a6c993277326c": {
+    "title": "Benchmarking machine learning force fields for geometry optimization of high-energy molecular crystals",
+    "date_seen": "2026-12-05",
+    "tags": [
+      "electrochemistry",
+      "MLFF",
+      "surface"
+    ]
+  },
+  "s2:496bfe9ccdef00c2b75c8b080c16bb8439786a05": {
+    "title": "Building Water Models Compatible with Charge Scaling Molecular Dynamics",
+    "date_seen": "2026-12-05",
+    "tags": [
+      "general"
+    ]
+  },
+  "s2:49ce29c9ab263507a3db72773353629eb9ce83ab": {
+    "title": "Density-based long-range electrostatic descriptors for machine learning force fields.",
+    "date_seen": "2026-12-05",
+    "tags": [
+      "MLFF"
+    ]
+  },
+  "s2:4b74d83d81741f903cabe558c2e506347f1a4a72": {
+    "title": "Point defect formation at finite temperatures with machine learning force fields",
+    "date_seen": "2026-12-05",
+    "tags": [
+      "electrochemistry",
+      "MLFF"
+    ]
+  },
+  "s2:4dc32cca40bb88d6064803277bef008fcbed3ae6": {
+    "title": "An optimization-based equilibrium measure describing fixed points of non-equilibrium dynamics: application to the edge of chaos",
+    "date_seen": "2026-12-05",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:4e1bc69cf10a36135db2ac02d70c69b7eee2a835": {
+    "title": "Slowly quenched, high pressure glassy B2O3 at DFT accuracy.",
+    "date_seen": "2026-12-05",
+    "tags": [
+      "electrochemistry",
+      "dft"
+    ]
   }
 }
