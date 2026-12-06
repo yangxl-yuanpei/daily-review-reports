@@ -13215,5 +13215,85 @@
       "electrochemistry",
       "dft"
     ]
+  },
+  "s2:00a385f88fcc01b9717060a60efc87d932f28651": {
+    "title": "AI-Driven Predictive Analytics for Smart and Sustainable Engineering Applications",
+    "date_seen": "2026-12-06",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:01d127e3e65458bc1b7dc0d6f5e498db33edbe4a": {
+    "title": "A Hybrid Clinical–Machine Learning Framework for Fall Risk Assessment Using Standardized Geriatric Measures",
+    "date_seen": "2026-12-06",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:02844ee2cceffcc3ea89a4a672a5218375b3a3a1": {
+    "title": "Long-Distance Pavement Crack Segmentation via Biologically Inspired Visual Mechanism and Spatiotemporal Feature Fusion",
+    "date_seen": "2026-12-06",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:029ccaedcc882e68a1a2a576310f8ccf8cac6904": {
+    "title": "A machine learning framework for developing quasilinear saturation rules for tokamak turbulent transport",
+    "date_seen": "2026-12-06",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:02f61216690ba6921abeeb365ac91c6ad6743fbe": {
+    "title": "Comparative Analysis of CNN and Vision Transformer Using Fusion Domain Features for AI-Generated Image Detection",
+    "date_seen": "2026-12-06",
+    "tags": [
+      "electrochemistry",
+      "generative"
+    ]
+  },
+  "s2:34d6f86c1ff37012fa9944ffd726c72571cf727e": {
+    "title": "Effects of Crystallization\nTime and N2 Heat\nTreatment on HF-Free MIL Frameworks for Enhancement of Open Metal\nSites and CO2, CH4, and N2 Selectivity:\nAn Experimental and Molecular Simulation Study",
+    "date_seen": "2026-12-06",
+    "tags": [
+      "electrochemistry",
+      "constant-potential",
+      "surface"
+    ]
+  },
+  "s2:f0118196e4d592f5df3fb329eab14677a6229f8c": {
+    "title": "Fine-tuning universal machine-learning interatomic potentials for adsorption isotherms",
+    "date_seen": "2026-12-06",
+    "tags": [
+      "electrochemistry",
+      "MLFF",
+      "surface",
+      "dft"
+    ]
+  },
+  "s2:0408453b7e29d3fd041ac40127b2df4cbd1feca6": {
+    "title": "Understanding Equilibrium Size Distribution of Metal Single Atoms, Clusters, and Particles from Thermodynamics",
+    "date_seen": "2026-12-06",
+    "tags": [
+      "catalysis",
+      "constant-potential"
+    ]
+  },
+  "s2:076d2eecab136abf819a39f62d93d9ca72d00efe": {
+    "title": "A large language models-guided grand canonical DFT framework for accelerating the discovery of efficient electrocatalysts",
+    "date_seen": "2026-12-06",
+    "tags": [
+      "electrochemistry",
+      "catalysis",
+      "constant-potential",
+      "dft"
+    ]
+  },
+  "s2:00a08b0902e7b10941f044639ba12b3edd916325": {
+    "title": "Cricket's Computational Core: Enhanced Shot Classification with Convolutional Neural Networks And SVM",
+    "date_seen": "2026-12-06",
+    "tags": [
+      "electrochemistry"
+    ]
   }
 }
