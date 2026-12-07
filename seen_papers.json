@@ -13295,5 +13295,83 @@
     "tags": [
       "electrochemistry"
     ]
+  },
+  "s2:16bfa0eaba90e7774a5db30731d8ff26ae481e0c": {
+    "title": "Efficient Multipolar Electrostatics Prediction in RNA via Multi-Output Gaussian Process Regression.",
+    "date_seen": "2026-12-07",
+    "tags": [
+      "general"
+    ]
+  },
+  "s2:002cf60b696c348322c5dca9eb35c79971be877d": {
+    "title": "Dynamic multimodal survival prediction in multiple myeloma integrating gene expression, longitudinal laboratory measurements, and treatment history",
+    "date_seen": "2026-12-07",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:02bf8279fd438716f2141f0495f22fd5df143b21": {
+    "title": "Explainable 1D-CNN for Automated Detection of Valvular Heart Diseases Using PCG Signals",
+    "date_seen": "2026-12-07",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:02dec79c02c7149b199796639248df3c830315a1": {
+    "title": "Fine-tuning universal machine-learning interatomic potentials for adsorption isotherms",
+    "date_seen": "2026-12-07",
+    "tags": [
+      "electrochemistry",
+      "MLFF",
+      "surface",
+      "dft"
+    ]
+  },
+  "s2:4f8a2c30e115c09bdf4ff64da01fd5bc57d265dc": {
+    "title": "An Artificial Neural Network-Based Data-Driven Embedded Controller Design for a Pneumatic Artificial Muscle-Actuated Pressing Unit",
+    "date_seen": "2026-12-07",
+    "tags": [
+      "general"
+    ]
+  },
+  "s2:4f93859879914bda3af1b2334f7023dd896233c8": {
+    "title": "Accelerating Fourth-Generation Machine Learning Potentials Using Quasi-Linear Scaling Particle Mesh Charge Equilibration",
+    "date_seen": "2026-12-07",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:4ff8c41aeea65f626c2a695b8104ee7a328f9d05": {
+    "title": "Enhanced deep potential model for fast and accurate molecular dynamics: application to the hydrated electron.",
+    "date_seen": "2026-12-07",
+    "tags": [
+      "electrochemistry",
+      "MLFF"
+    ]
+  },
+  "s2:501ae446ed6fe18347b32ab5acd649c982333612": {
+    "title": "Machine Learning Interatomic Potentials for Catalysis.",
+    "date_seen": "2026-12-07",
+    "tags": [
+      "electrochemistry",
+      "MLFF",
+      "catalysis"
+    ]
+  },
+  "s2:510815091fbf58d1822cc09dc8330956d506bc86": {
+    "title": "Charge-Optimized Electrostatic Interaction Atom-Centered Neural Network Algorithm.",
+    "date_seen": "2026-12-07",
+    "tags": [
+      "electrochemistry",
+      "dft"
+    ]
+  },
+  "s2:511bf5c9de93391029b7c07cb8b42e65edacc711": {
+    "title": "17O NMR Spectroscopy Reveals CO2 Speciation and Dynamics in Hydroxide‐Based Carbon Capture Materials",
+    "date_seen": "2026-12-07",
+    "tags": [
+      "dft",
+      "generative"
+    ]
   }
 }
