@@ -13373,5 +13373,79 @@
       "dft",
       "generative"
     ]
+  },
+  "s2:02bcb72f6bf29e6a109ad6162300872e3174aa3b": {
+    "title": "Framework Charges Inform Deep Learning of Metal-Organic Framework Hydrophobicity through the Pore Electrostatic Potential",
+    "date_seen": "2026-12-08",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:bf7f12e8813619d32d27db55318bddeba479d6f7": {
+    "title": "Kiinteän elektrolyyttirajapinnan rakenteen selvittäminen Li-ioni akuissa käyttäen atomistisia koneoppimismenetelmiä",
+    "date_seen": "2026-12-08",
+    "tags": [
+      "electrochemistry",
+      "surface",
+      "dft",
+      "generative"
+    ]
+  },
+  "s2:00a14b7662a233a1ed0cc971ec96cb6d99310fa8": {
+    "title": "Enhancing face recognition performance: a comprehensive evaluation of deep learning models and a novel ensemble approach with hyperparameter tuning",
+    "date_seen": "2026-12-08",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:00a189c24295b86bbcca8407b5912559a84b8fea": {
+    "title": "Comparison of deep learning architectures for predicting amyloid positivity in Alzheimer’s disease, mild cognitive impairment, and healthy aging, from T1-weighted brain structural MRI",
+    "date_seen": "2026-12-08",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:00a4042c4b3c7ee7f0b26d093dec0640e52e28be": {
+    "title": "AstroSpy: On detecting Fake Images in Astronomy via Joint Image-Spectral Representations",
+    "date_seen": "2026-12-08",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:00a57a9633ce7d16b2ad46fad768b40f05cc8b59": {
+    "title": "Exploring Data-Efficient Physics-Informed Neural Networks for Fluid Simulation",
+    "date_seen": "2026-12-08",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:00a65512b364971b508520d9e973504012b032c7": {
+    "title": "Integrated CNN and Recurrent Neural Network Model for Phishing Website Detection",
+    "date_seen": "2026-12-08",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:00ae74f05d6110acf2311f86b7184f6a9cc6066a": {
+    "title": "Video Image Recognition of Car Track Characteristics at Intersections",
+    "date_seen": "2026-12-08",
+    "tags": [
+      "electrochemistry",
+      "generative"
+    ]
+  },
+  "s2:00bcb509c9440cf02974835d66b70375a1c4d385": {
+    "title": "Unsupervised representation learning with Hebbian synaptic and structural plasticity in brain-like feedforward neural networks",
+    "date_seen": "2026-12-08",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:00bf9e290faaf044d2f3b2e4bd7d2212b064df14": {
+    "title": "Data-Driven Identification of Crane Dynamics Using Regularized Genetic Programming",
+    "date_seen": "2026-12-08",
+    "tags": [
+      "electrochemistry"
+    ]
   }
 }
