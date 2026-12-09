@@ -13447,5 +13447,86 @@
     "tags": [
       "electrochemistry"
     ]
+  },
+  "s2:0865cce5c3f945f2b49c2bdd96a5e6dbd6aa32ff": {
+    "title": "Explicit and Parallelized Octupole and Hexadecapole Moment Interactions in Flexible Smooth Particle Mesh Ewald.",
+    "date_seen": "2026-12-09",
+    "tags": [
+      "electrochemistry",
+      "MLFF",
+      "surface"
+    ]
+  },
+  "s2:24aa2838c0df4115f0e0169bd47b641b77811144": {
+    "title": "Atomic Mechanism of Graphene Growth on Lattice-Mismatched Ru(0001) Surface.",
+    "date_seen": "2026-12-09",
+    "tags": [
+      "MLFF",
+      "surface"
+    ]
+  },
+  "s2:58726c8a1e3534b2ec48658197117c7686d652a1": {
+    "title": "Bottom-Up Prediction of Amorphous Poly(1,3-dioxolane) Microstructures using Ab Initio Reactive Machine-Learning Force Fields",
+    "date_seen": "2026-12-09",
+    "tags": [
+      "NQE",
+      "dft"
+    ]
+  },
+  "s2:d21f4f22d4207d87653699f0ef186a112b0e6394": {
+    "title": "Oxygen plasma-engineered resin–carbon interfaces in 3D-printed hollow microneedle electrodes for IL-6 detection",
+    "date_seen": "2026-12-09",
+    "tags": [
+      "electrochemistry",
+      "surface",
+      "generative"
+    ]
+  },
+  "s2:4c081aec0672bc4cf61c3919dd2a37c6f9480ec4": {
+    "title": "MLIP-MC: Adsorption Simulations using Machine-Learned Interatomic Potentials",
+    "date_seen": "2026-12-09",
+    "tags": [
+      "electrochemistry",
+      "MLFF",
+      "constant-potential",
+      "surface",
+      "dft"
+    ]
+  },
+  "s2:7db18c8be1a6d232dfcb69f5d8817c763999f083": {
+    "title": "The Application of Computer Vision Technology in the Field of Agricultural Automation",
+    "date_seen": "2026-12-09",
+    "tags": [
+      "general"
+    ]
+  },
+  "s2:5129eaabe0599f5dbedafc4e565b091bbc0b26b8": {
+    "title": "Molecular Dynamics and Machine Learning Unlock Possibilities in Beauty Design - A Perspective",
+    "date_seen": "2026-12-09",
+    "tags": [
+      "general"
+    ]
+  },
+  "s2:51822dbed5ad9629e995562f6d8931900b84df9f": {
+    "title": "Study on Multi-Agent Interactive Learning Models Oriented Towards Dynamic Interactive Topologies",
+    "date_seen": "2026-12-09",
+    "tags": [
+      "active-learning"
+    ]
+  },
+  "s2:51b384a8af22d02c81aa6e104e81f2da84035bb3": {
+    "title": "Airfoil Aerodynamic Force Prediction Based on Graph Neural Networks",
+    "date_seen": "2026-12-09",
+    "tags": [
+      "generative"
+    ]
+  },
+  "s2:51c184bc40aa1960958a5950d3a9e2f5f1dc751a": {
+    "title": "LLaMP: Large Language Model Made Powerful for High-fidelity Materials Knowledge Retrieval and Distillation",
+    "date_seen": "2026-12-09",
+    "tags": [
+      "surface",
+      "generative"
+    ]
   }
 }
