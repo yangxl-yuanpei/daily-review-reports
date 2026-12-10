@@ -13528,5 +13528,83 @@
       "surface",
       "generative"
     ]
+  },
+  "s2:3beafc5f636892678426f25bf0856043289025d0": {
+    "title": "AutoSolvate 2.0: Automated preparation of chemically diverse explicit-solvent systems for multiscale molecular simulation.",
+    "date_seen": "2026-12-10",
+    "tags": [
+      "electrochemistry",
+      "MLFF",
+      "surface",
+      "generative"
+    ]
+  },
+  "s2:572c8f8a0845f99f4f4090de08edc7b63d109485": {
+    "title": "Artificial Intelligence in Natural Carbon Sink Research: A Scientometric Review and Evolutionary Analysis (2001-2025)",
+    "date_seen": "2026-12-10",
+    "tags": [
+      "general"
+    ]
+  },
+  "s2:51cc83274740e3af6f3792231a8b6ae2e341aa15": {
+    "title": "Molecular dynamics of liquid–electrode interface by integrating Coulomb interaction into universal neural network potential",
+    "date_seen": "2026-12-10",
+    "tags": [
+      "electrochemistry",
+      "MLFF",
+      "surface"
+    ]
+  },
+  "s2:51eeae72e82af98d17a4da18d9c2ae584a4877cd": {
+    "title": "Adaptive-precision potentials for large-scale atomistic simulations.",
+    "date_seen": "2026-12-10",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:533b932f17039b9b9fa21a66d49be681b358c9f6": {
+    "title": "Artificial intelligence in periodontics: Transforming the future of periodontal care",
+    "date_seen": "2026-12-10",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:53c5a198b93de54a47a4c82bdb56a0f6743d3b9c": {
+    "title": "New Waves in Academic Accounting Research:\n Capturing the Future",
+    "date_seen": "2026-12-10",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:53fcbd5cf105d82a7f476f4811455e46ced24b25": {
+    "title": "Assessment of Embedding Schemes in a Hybrid Machine Learning/Classical Potentials (ML/MM) Approach",
+    "date_seen": "2026-12-10",
+    "tags": [
+      "electrochemistry",
+      "MLFF",
+      "dft"
+    ]
+  },
+  "s2:560bd90ac89231cff069831c14106413637942fb": {
+    "title": "Machine Learning Algorithms to Defend Against Routing Attacks on the Internet of Things: A Systematic Literature Review",
+    "date_seen": "2026-12-10",
+    "tags": [
+      "general"
+    ]
+  },
+  "s2:5846922d2e8bbec6a049f57392b9daafd9617d09": {
+    "title": "Skin Conformal Force Myography Based on Laser Induced Graphene Strain Sensors",
+    "date_seen": "2026-12-10",
+    "tags": [
+      "electrochemistry",
+      "surface"
+    ]
+  },
+  "s2:5936cc6c92e02c4265a624d0ea6257c1f777b17a": {
+    "title": "A predictive machine learning force field framework for liquid electrolyte development",
+    "date_seen": "2026-12-10",
+    "tags": [
+      "MLFF"
+    ]
   }
 }
