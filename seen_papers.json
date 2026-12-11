@@ -13606,5 +13606,88 @@
     "tags": [
       "MLFF"
     ]
+  },
+  "s2:7e73493305e51e32127b007d2f6c1a5bd1c3a232": {
+    "title": "A predictive machine learning force-field framework for liquid electrolyte development",
+    "date_seen": "2026-12-12",
+    "tags": [
+      "MLFF"
+    ]
+  },
+  "s2:ca523d4f44d93c545cbf5c8823b4fc6d6fdcf992": {
+    "title": "Kinetics of Charge Reversal in the Double Layer Studied with an Electrochemical Quartz Crystal Microbalance (EQCM-D)",
+    "date_seen": "2026-12-12",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:cf7bb3335de7caff42cf966ed7845533d39546dd": {
+    "title": "(Invited) Effect of Electrode Polarization on Oxide Ion-Conducting and Proton-Conducting Electrolytes",
+    "date_seen": "2026-12-12",
+    "tags": [
+      "electrochemistry",
+      "surface"
+    ]
+  },
+  "s2:d2d7fa230fb003ab2e6c0b877e40d1d9f949d5c4": {
+    "title": "Structural and Electrochemical Discussion on Direct Electron Transfer-Type Bioelectrocatalysis By Membrane-Bound Fructose Dehydrogenase from Gluconobacter Japonicus",
+    "date_seen": "2026-12-12",
+    "tags": [
+      "electrochemistry",
+      "catalysis",
+      "surface"
+    ]
+  },
+  "s2:dc0a8a2a3dac64bedfb7f7e32d104fb45100db9f": {
+    "title": "The Heterogeneity of Turn-over Number in Electrocatalysis",
+    "date_seen": "2026-12-12",
+    "tags": [
+      "electrochemistry",
+      "catalysis",
+      "surface"
+    ]
+  },
+  "s2:e0fbe9b89f57ebc60f3f26a9cb186fd6749a750b": {
+    "title": "Potential-dependent activities in interpreting the reaction mechanism of dual-metal atom catalysts for Li-CO2 batteries.",
+    "date_seen": "2026-12-12",
+    "tags": [
+      "electrochemistry",
+      "catalysis",
+      "surface"
+    ]
+  },
+  "s2:e10a1814c8b271be7be37960eefd4dc69ed58575": {
+    "title": "EIS Study on Dissolution Behavior of Al Alloy Covered with Adhesive",
+    "date_seen": "2026-12-12",
+    "tags": [
+      "electrochemistry",
+      "surface"
+    ]
+  },
+  "s2:eb0cb48875d849bfd149c368fc6057fd168ca955": {
+    "title": "Electrochemical C–H Arylation of Polythiophenes By Using Aryldiazonium Salts",
+    "date_seen": "2026-12-12",
+    "tags": [
+      "electrochemistry",
+      "catalysis"
+    ]
+  },
+  "s2:eeb32434ca51a93f53a8a2cc62c2c9cc530ad4ed": {
+    "title": "Grand Canonical Ensemble Approaches in CP2K for Modeling Electrochemistry at Constant Electrode Potentials.",
+    "date_seen": "2026-12-12",
+    "tags": [
+      "electrochemistry",
+      "constant-potential",
+      "surface",
+      "dft"
+    ]
+  },
+  "s2:fbf13e03123e6435fb1ab109eac606f0a8dea4bd": {
+    "title": "Synthesis, Electrochemistry and Density Functional Theory of Osmium(II) Containing Different 2,2′:6′,2″-Terpyridines",
+    "date_seen": "2026-12-12",
+    "tags": [
+      "electrochemistry",
+      "dft"
+    ]
   }
 }
