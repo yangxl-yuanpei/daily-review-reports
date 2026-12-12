@@ -3,132 +3,133 @@
 ## 📊 统计概览
 
 - 检索源: arXiv (last 24h) + Semantic Scholar (不限日期)
-- 原始候选: 1174 篇（S2: 1173, arXiv: 1）
-- 有效去重后: 736 篇
+- 原始候选: 2843 篇（S2: 2842, arXiv: 1）
+- 有效去重后: 1439 篇
 - 下载 PDF: 0 篇
 - 实际精读: 5 篇
 
 ## 📑 论文详情（按相关性排序）
 
-### 1. A predictive machine learning force-field framework for liquid electrolyte development ⭐⭐
+### 1. Artificial Intelligence in Gaming ⭐⭐
 
 - **来源:** None
 - **期刊/出处:** arXiv preprint
-- **发布日期:** 2025-04-01
-- **作者:** Sheng Gong; Yu-Min Zhang; Zhen-Hai Mu; Zhi-Chen Pu; Hongyi Wang et al.
-- **摘要（原文）:** Despite the widespread applications of machine learning force fields (MLFFs) in solids and small molecules, there is a notable gap in applying MLFFs to simulate liquid electrolytes—a critical component of current commercial lithium-ion batteries. Here we introduce ByteDance Artificial intelligence Molecular simulation Booster (BAMBOO), a predictive framework for molecular dynamics simulations, with a demonstration of its capability in the context of liquid electrolytes for lithium batteries. We ...
+- **发布日期:** 2026-12-09
+- **作者:** G. J. Kumbhar; Sarthak Doke
+- **摘要（原文）:** Artificial Intelligence (AI) has become a transformative force in the gaming industry, revolutionizing player experiences and game development processes. This abstract provides an overview of the profound impact of AI on gaming and explores key advancements and applications in this dynamic field. AI-powered gaming has seen remarkable progress, thanks to machine learning algorithms, neural networks, and data-driven techniques. Game developers are now able to create more immersive and adaptive gam...
 - **阅读模式:** 🔍 精读
 - **PDF 状态:** ⚠️ 仅摘要
-- **原文链接:** https://www.semanticscholar.org/paper/7e73493305e51e32127b007d2f6c1a5bd1c3a232
-- **标签:** MLFF
+- **原文链接:** https://www.semanticscholar.org/paper/045981b231339d708d600d10d1c578cb1e2c1ad8
+- **标签:** general
 
-### 2. Kinetics of Charge Reversal in the Double Layer Studied with an Electrochemical Quartz Crystal Microbalance (EQCM-D) ⭐⭐
+### 2. Guest-Agnostic Descriptors Enable Machine-Learning Virtual Screening of Metal-Organic Frameworks for Xenon/Krypton Separation. ⭐⭐
 
 - **来源:** None
 - **期刊/出处:** arXiv preprint
-- **发布日期:** 2024-08-09
-- **作者:** A. Langhoff; C. Leppin; D. Johannsmann
-- **摘要（原文）:** Normal pulse voltammetry on inert electrolytes was combined with a new electrochemical quartz crystal microbalance (EQCM) with millisecond time resolution, which allows to probe the kinetics of charge reversal in the diffuse double layer (DL) after a step in electrode potential. The QCM responds to the charge reversal because the local viscosity-density product depends on the type and the concentration of the ions. The time resolution was improved to 1 ms using multifrequency lockin amplificatio...
+- **发布日期:** 2026-12-09
+- **作者:** Jun Li; Xin-Hao Tu; Li-Pan Xin; Lin'an Li; Zhi-Yong Wang et al.
+- **摘要（原文）:** Capturing radioactive xenon and krypton from nuclear-reprocessing off-gas requires porous adsorbents with high Xe/Kr selectivity, but exhaustively simulating all candidate materials is computationally expensive. We computed equilibrium Xe/Kr selectivity by grand-canonical Monte Carlo for 12,010 metal-organic frameworks from the CoRE MOF 2019 database and trained predictive models on the results. Using only guest-agnostic descriptors, namely pore geometry, revised-autocorrelation chemistry, and g...
 - **阅读模式:** 🔍 精读
 - **PDF 状态:** ⚠️ 仅摘要
-- **原文链接:** https://www.semanticscholar.org/paper/ca523d4f44d93c545cbf5c8823b4fc6d6fdcf992
+- **原文链接:** https://www.semanticscholar.org/paper/284ada17546cc5366fd362c30de7477b7fa6d687
+- **标签:** general
+
+### 3. AI-Assisted Identification of Parameters in a Variable-Order Fractional HIV Dynamical System Using Physics-Informed Neural Networks ⭐⭐
+
+- **来源:** None
+- **期刊/出处:** arXiv preprint
+- **发布日期:** 2026-10-01
+- **作者:** Hamza Azroul; Dounia Rachyq; H. Tairi
+- **摘要（原文）:** In this paper, we study an issue through calculating the parameters identified by combining the variable-order fractional HIV model and physics informed neural networks during time. Model includes value effects via a Caputo derivative of a variable order, which enables the dynamics of infection to evolve as a function of the physical state of the system. We develop a PINN architecture that estimates the fractional order and the epidemiological parameters simultaneously from sparse and noisy obse...
+- **阅读模式:** 🔍 精读
+- **PDF 状态:** ⚠️ 仅摘要
+- **原文链接:** https://www.semanticscholar.org/paper/02776b75c6b659eae8adf798d0b1ca29e31df0a0
 - **标签:** electrochemistry
 
-### 3. (Invited) Effect of Electrode Polarization on Oxide Ion-Conducting and Proton-Conducting Electrolytes ⭐⭐
+### 4. Applying Neuro-Symbolic AI Architectures to Engineering Design in 4D Printing ⭐⭐
 
 - **来源:** None
 - **期刊/出处:** arXiv preprint
-- **发布日期:** 2024-11-22
-- **作者:** T. Kawada; Youzi Yamaguchi; Marika Sakai; R. Budiman; Mina Yamaguchi et al.
-- **摘要（原文）:** Polarization at the electrode/electrolyte interface has been a central issue in electrochemistry, which is also true for high-temperature ion conducting devices. Charge transfer limitation does not simply apply to such interfaces where electrons make direct exchange. Thus, overpotentials have been discussed in terms of a shift of local oxygen activity from equilibrium with the gas phase [1]. This approach has been successful in explaining phenomena at high temperature electrodes, such as large c...
+- **发布日期:** 2026-08-23
+- **作者:** Oualid Bougzime; Hichem Seriket; Christophe Cruz; F. Demoly
+- **摘要（原文）:** 
+ Neuro-symbolic artificial intelligence (NSAI) has emerged as a promising hybrid paradigm, combining the pattern recognition capabilities of neural networks with the structured reasoning power of symbolic systems. While significant theoretical advances have been made in recent years, the practical deployment of NSAI in complex engineering domains remains limited and underexplored. In this paper, we investigate the practical utility of several representative NSAI architectures by applying them t...
 - **阅读模式:** 🔍 精读
 - **PDF 状态:** ⚠️ 仅摘要
-- **原文链接:** https://www.semanticscholar.org/paper/cf7bb3335de7caff42cf966ed7845533d39546dd
-- **标签:** electrochemistry, surface
+- **原文链接:** https://www.semanticscholar.org/paper/02f06375cbba81ecb93c46dfbb674ce7b3bd7310
+- **标签:** electrochemistry, generative
 
-### 4. Structural and Electrochemical Discussion on Direct Electron Transfer-Type Bioelectrocatalysis By Membrane-Bound Fructose Dehydrogenase from Gluconobacter Japonicus ⭐⭐
+### 5. Simulations of Vapor-Liquid and Adsorption Equilibria using Machine Learned Interatomic Potentials ⭐⭐
 
 - **来源:** None
 - **期刊/出处:** arXiv preprint
-- **发布日期:** 2024-11-22
-- **作者:** Yohei Suzuki; K. Sowa; K. Kano; Yuki Kitazumi; O. Shirai
-- **摘要（原文）:** Oxidoreductases have been utilized as bioelectrocatalysts to realize a variety of biotechnologies, such as biosensors, biofuel cells, solar fuel production, carbon dioxide capture and utilization, and cofactor-regeneration systems. These systems are based on bioelectrocatalysis which couples electrode and enzymatic reactions. Several metalloenzymes can communicate electronically with suitable electrodes without redox mediators. This phenomenon has been termed “direct electron transfer (DET)-type...
+- **发布日期:** 2026-12-09
+- **作者:** Aditya Karande; Ping Yang; Peng Bai
+- **摘要（原文）:** Foundation machine-learned interatomic potentials (MLIPs), trained on large first-principles (FP) datasets, are often described as enabling near-FP accuracy at a fraction of their computational cost. While modern MLIPs have clustered on standard benchmarks of FP energies and forces, their performance has not been systematically demonstrated on thermophysical properties such as phase and adsorption equilibria, which are known to be sensitive to small errors in the potential. Here, we report the v...
 - **阅读模式:** 🔍 精读
 - **PDF 状态:** ⚠️ 仅摘要
-- **原文链接:** https://www.semanticscholar.org/paper/d2d7fa230fb003ab2e6c0b877e40d1d9f949d5c4
-- **标签:** electrochemistry, catalysis, surface
+- **原文链接:** https://www.semanticscholar.org/paper/2ef8a25232163fcad35065d03d853d3c4a9d2351
+- **标签:** electrochemistry, MLFF, constant-potential, surface
 
-### 5. The Heterogeneity of Turn-over Number in Electrocatalysis ⭐⭐
-
-- **来源:** None
-- **期刊/出处:** arXiv preprint
-- **发布日期:** 2024-08-09
-- **作者:** Miguel Orozco; Joseph Gott; L. Sepunaru
-- **摘要（原文）:** Chemical catalysts dominate the multi-billion global revenue of the chemical industry because they accelerate the time it takes a particular reaction to reach equilibrium without altering the equilibrium constant. Electrocatalysis can provide significant benefits compared to other methods, as it has minimal purification and separation costs, is operational at low temperatures and pressures, replaces hazardous and toxic chemical sources with electric current, and can be integrated with renewable ...
-- **阅读模式:** 🔍 精读
-- **PDF 状态:** ⚠️ 仅摘要
-- **原文链接:** https://www.semanticscholar.org/paper/dc0a8a2a3dac64bedfb7f7e32d104fb45100db9f
-- **标签:** electrochemistry, catalysis, surface
-
-### 6. Potential-dependent activities in interpreting the reaction mechanism of dual-metal atom catalysts for Li-CO2 batteries. ⭐⭐
+### 6. Electrolyte-mediated interaction between charged surfaces at constant electrolyte chemical potential: Effects of surface dielectric constant and reservoir salt concentration ⭐⭐
 
 - **来源:** None
 - **期刊/出处:** arXiv preprint
-- **发布日期:** 2024-04-01
-- **作者:** Xiaolin Liu; Meng-Jun Zhou; Xiao-Bin Liao; Yan Zhao
-- **摘要（原文）:** CO2 electrochemistry has been considered as a promising cathode reaction for energy storage due to its high theoretical energy density, high electrochemical potential, and ability to fix CO2. However, the low efficiency and poor reversibility of Li-CO2 evolution significantly impede the applications of Li-CO2 batteries. Herein, first-principles calculations were employed to investigate the 21 M1M2N4C dual-atom catalysts and explore the catalytic mechanism for the Li-CO2 evolution reaction. Among...
+- **发布日期:** 2026-12-09
+- **作者:** A. Pereira dos Santos; Xian-Feng He; R. Netz
+- **摘要（原文）:** We investigate electrolyte-mediated interactions between equally charged dielectric surfaces using grand canonical Monte Carlo simulations of the primitive model. For prescribed ionic chemical potential, we examine how equivalent reservoir salt concentration and dielectric contrast influence ionic distributions and the resulting surface-surface pressure. Our results show that, for low-dielectric surfaces ($\varepsilon_\mathrm{sur}=4$), the number of cations and anions within the confining region...
 - **阅读模式:** 📋 摘要
 - **PDF 状态:** ⚠️ 仅摘要
-- **原文链接:** https://www.semanticscholar.org/paper/e0fbe9b89f57ebc60f3f26a9cb186fd6749a750b
-- **标签:** electrochemistry, catalysis, surface
+- **原文链接:** https://www.semanticscholar.org/paper/41562ba1a22af2696dbb681f53bf115ebc942ac3
+- **标签:** electrochemistry, constant-potential, surface
 
-### 7. EIS Study on Dissolution Behavior of Al Alloy Covered with Adhesive ⭐⭐
-
-- **来源:** None
-- **期刊/出处:** arXiv preprint
-- **发布日期:** 2024-11-22
-- **作者:** Yuri Kuramoto; Yoshinao Hoshi
-- **摘要（原文）:** Adhesive bonding technology has an attractive attention in the bonding of the various components of fuel cell vehicle for weight reduction. Because the adhesive degradation may occur due to the occurrence of the corrosion of bonded materials caused by penetration of electrolyte into the adhesive, the development of the corrosion evaluation method for metal materials bonded by adhesive is required. An electrochemical impedance spectroscopy (EIS) is useful method to examine the corrosion of metal ...
-- **阅读模式:** 📋 摘要
-- **PDF 状态:** ⚠️ 仅摘要
-- **原文链接:** https://www.semanticscholar.org/paper/e10a1814c8b271be7be37960eefd4dc69ed58575
-- **标签:** electrochemistry, surface
-
-### 8. Electrochemical C–H Arylation of Polythiophenes By Using Aryldiazonium Salts ⭐⭐
+### 7. Thermomechanical Density Functional Theory of Nanoconfined Electrolytes with Finite-Size Zwitterions ⭐⭐
 
 - **来源:** None
 - **期刊/出处:** arXiv preprint
-- **发布日期:** 2024-11-22
-- **作者:** Satoshi Koiso; Kosuke Sato; S. Inagi
-- **摘要（原文）:** Electrochemical post-functionalization is a polymer reaction method in which a nucleophile (or electrophile) attacks the doping state of a π-conjugated polymer generated by applying a potential to the polymer film1,2). This reaction scheme faces various challenges, including the limitation that only conducting polymers can be used as a precursor in the solid state. In order to solve this problem, development of a liquid-phase electrochemical post-functionalization is required. However, it is als...
+- **发布日期:** 2026-12-08
+- **作者:** Y. Budkov; N. Kalikin; P. Brandyshev; V. Vasileva; A. Semenchuk et al.
+- **摘要（原文）:** We develop a thermomechanical density functional theory of electrolyte solutions containing rigid finite-size zwitterions confined between charged planar walls. The theory combines Rosenfeld's fundamental measure theory, an explicit description of the spatially separated molecular charge sites at the mean-field level, and a regularized Green-function functional for ionic electrostatic correlations. We derive the local normal stress, including a force-transfer contribution due to the finite separ...
 - **阅读模式:** 📋 摘要
 - **PDF 状态:** ⚠️ 仅摘要
-- **原文链接:** https://www.semanticscholar.org/paper/eb0cb48875d849bfd149c368fc6057fd168ca955
-- **标签:** electrochemistry, catalysis
+- **原文链接:** https://www.semanticscholar.org/paper/a4a638c16e9234f4cc18afe0b2d31d8e5133244a
+- **标签:** surface, dft
 
-### 9. Grand Canonical Ensemble Approaches in CP2K for Modeling Electrochemistry at Constant Electrode Potentials. ⭐⭐
+### 8. Electrostatic Adsorption and Excluded Volume in Osmolyte-Modulated Disjoining Pressure of Nanoconfined Electrolytes ⭐⭐
 
 - **来源:** None
 - **期刊/出处:** arXiv preprint
-- **发布日期:** 2024-09-06
-- **作者:** Zi-Wei Chai; S. Luber
-- **摘要（原文）:** In electrochemical experiments, the number of electrons of the electrode immersed in the electrolyte is usually variable. Additionally, the numbers of adsorbed substances on the surface of the electrode, the solvent molecules, and counter charge ions in the near-surface region can also vary. Treating electrochemical solid-liquid interfaces with the typical fixed electron number density functional theory (DFT) approach tends to be a challenge. This can be addressed by using grand canonical ensemb...
+- **发布日期:** 2026-12-09
+- **作者:** A. Semenchuk; V. Vasileva; N. Kalikin; P. Brandyshev; Y. Budkov et al.
+- **摘要（原文）:** We investigate the effect of zwitterionic osmolytes on the disjoining pressure of an aqueous electrolyte confined between charged walls. Grand canonical Monte Carlo simulations are performed for the primitive model of this electrolyte, the same model as in the modified Poisson--Boltzmann theory of Vasileva \textit{et al.} The simulations include explicit wall charges, the excluded volume of particles and electrostatic correlations. The osmolytes are represented by rigid dipolar hard spheres with...
 - **阅读模式:** 📋 摘要
 - **PDF 状态:** ⚠️ 仅摘要
-- **原文链接:** https://www.semanticscholar.org/paper/eeb32434ca51a93f53a8a2cc62c2c9cc530ad4ed
-- **标签:** electrochemistry, constant-potential, surface, dft
+- **原文链接:** https://www.semanticscholar.org/paper/e0b57918847fe76d9a2fcc92b543b7ea8a3a868f
+- **标签:** constant-potential, surface
 
-### 10. Synthesis, Electrochemistry and Density Functional Theory of Osmium(II) Containing Different 2,2′:6′,2″-Terpyridines ⭐⭐
+### 9. Application of Machine Learning Models to Predict Clinical Outcomes in Low-Resource Settings ⭐⭐
 
 - **来源:** None
 - **期刊/出处:** arXiv preprint
-- **发布日期:** 2024-10-27
-- **作者:** Nandisiwe G. S. Mateyise; M. M. Conradie; J. Conradie
-- **摘要（原文）:** In coordination chemistry, 2,2′:6′,2″-terpyridine is a versatile and extensively studied tridentate ligand. Terpyridine forms stable complexes with a variety of metal ions through coordination sites provided by the three nitrogen atoms in its pyridine rings. This paper presents an electrochemical study on various bis(terpyridine)osmium(II) complexes, addressing the absence of a systematic investigation into their redox behavior. Additionally, a computational chemistry analysis was conducted on t...
+- **发布日期:** 2025
+- **作者:** Nauman Ali Ch
+- **摘要（原文）:** Healthcare systems in low-resource environments are usually challenged by limited medical staff, poor diagnostic tools, and delayed clinical decision processes. These restrictions add to the risk of preventable morbidity and mortality. Recent developments in machine learning (ML) provide promising prospects to assist healthcare workers with the predictive analysis of the outcomes of clinical cases based on routine patient data. This study investigates the use of ML models (logistic regression, r...
 - **阅读模式:** 📋 摘要
 - **PDF 状态:** ⚠️ 仅摘要
-- **原文链接:** https://www.semanticscholar.org/paper/fbf13e03123e6435fb1ab109eac606f0a8dea4bd
-- **标签:** electrochemistry, dft
+- **原文链接:** https://www.semanticscholar.org/paper/00f51ddd6871365c75e12a08d90f566104a85a4b
+- **标签:** electrochemistry, generative
+
+### 10. A Review of Deep Learning-Based Image Super-Resolution Reconstruction Methods ⭐⭐
+
+- **来源:** None
+- **期刊/出处:** arXiv preprint
+- **发布日期:** 2025
+- **作者:** Wen-Qiang Xi; Zairila Juria Zainal Abidin; Cheng Peng; T. E. Nyamasvisva
+- **摘要（原文）:** Image Super-Resolution (SR) technology aims to reconstruct High-Resolution (HR) images from Low-Resolution (LR) images, holding significant application value in fields such as medical imaging analysis, satellite remote sensing, video enhancement, and security surveillance. In recent years, deep learning methods have significantly advanced the development of image super-resolution technology due to their powerful feature extraction capabilities. This paper systematically reviews the current resea...
+- **阅读模式:** 📋 摘要
+- **PDF 状态:** ⚠️ 仅摘要
+- **原文链接:** https://www.semanticscholar.org/paper/0290acab1c6a9bc8f520e618b18dbeec7a6d8eac
+- **标签:** electrochemistry, generative
 
 ## 💡 今日亮点
 
