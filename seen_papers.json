@@ -13769,5 +13769,83 @@
       "electrochemistry",
       "generative"
     ]
+  },
+  "s2:192fb64573a4cf6653aff38ba08392974ab763fb": {
+    "title": "8. On the History and Aesthetics of Photorealistic Computer Graphics",
+    "date_seen": "2026-12-13",
+    "tags": [
+      "general"
+    ]
+  },
+  "s2:59a2dd520042f8d63fcbccb4572e52634709fc28": {
+    "title": "DPmoire: a tool for constructing accurate machine learning force fields in moiré systems",
+    "date_seen": "2026-12-13",
+    "tags": [
+      "electrochemistry",
+      "MLFF",
+      "dft"
+    ]
+  },
+  "s2:59ee831de0e31b20a6e93c0342ee6e8900f0decf": {
+    "title": "Learning Equivariant Non-Local Electron Density Functionals",
+    "date_seen": "2026-12-13",
+    "tags": [
+      "dft"
+    ]
+  },
+  "s2:59f68cbdf5a9968c98706eccdc1c36d0f101f3d4": {
+    "title": "Crop Recommendation and Crop Yield Estimation Using Machine Learning and IoT",
+    "date_seen": "2026-12-13",
+    "tags": [
+      "electrochemistry",
+      "surface"
+    ]
+  },
+  "s2:5a3e13e74cc71495be7a902944171665d76f57a5": {
+    "title": "The Role of Artificial Intelligence on the Evolution of Accounting",
+    "date_seen": "2026-12-13",
+    "tags": [
+      "general"
+    ]
+  },
+  "s2:5b11e9efd0b0a33a355a0180d450da1fd0671dba": {
+    "title": "Hand Gesture Recognition Across Various Limb Positions Using a Multimodal Sensing System Based on Self-Adaptive Data-Fusion and Convolutional Neural Networks (CNNs)",
+    "date_seen": "2026-12-13",
+    "tags": [
+      "electrochemistry",
+      "surface"
+    ]
+  },
+  "s2:5cc744839ee242516a8e15f82ec68c2ffff2de12": {
+    "title": "Atomistic evolution of active sites in multi-component heterogeneous catalysts",
+    "date_seen": "2026-12-13",
+    "tags": [
+      "catalysis",
+      "surface",
+      "active-learning"
+    ]
+  },
+  "s2:5ce6e2e05f57d04fa925cfcba1b24f2751601992": {
+    "title": "Unveiling the Power of Data: A Journey Through Machine Learning Techniques",
+    "date_seen": "2026-12-13",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:5d11a12450ad4bc83cecfa7f253ff3814f4919ec": {
+    "title": "Exploiting Metal-Organic Frameworks for Vinylidene Fluoride Adsorption: From Force Field Development, Computational Screening to Machine Learning.",
+    "date_seen": "2026-12-13",
+    "tags": [
+      "electrochemistry",
+      "surface"
+    ]
+  },
+  "s2:5db99377a8edba372efd91c19af5cdd1e0560d3c": {
+    "title": "Making 2D Materials Sparkle in Energy Storage via Assembly.",
+    "date_seen": "2026-12-13",
+    "tags": [
+      "electrochemistry",
+      "surface"
+    ]
   }
 }
