@@ -13847,5 +13847,85 @@
       "electrochemistry",
       "surface"
     ]
+  },
+  "s2:0289a98947fd77e02602f6be9ab95be2a1530a0f": {
+    "title": "Physics-informed neural network for predicting myocardial mechanics from in vivo physiological measurements.",
+    "date_seen": "2026-12-14",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:5dbf30fdbc87df1dd0ce563851bd99d819158615": {
+    "title": "Machine learning-driven investigation of the structure and dynamics of the BMIM-BF4 room temperature ionic liquid.",
+    "date_seen": "2026-12-14",
+    "tags": [
+      "electrochemistry",
+      "dft",
+      "generative"
+    ]
+  },
+  "s2:5dcbbf09262f23be042fe83f6b3a4beae2687a1c": {
+    "title": "C-Pol: Point charge perturbation scheme for mapping tensor moment surfaces",
+    "date_seen": "2026-12-14",
+    "tags": [
+      "electrochemistry",
+      "surface"
+    ]
+  },
+  "s2:5ddf4747415d0fa42dc3fe2d8ab7bcbf7c818706": {
+    "title": "Combining a climate-permafrost model with fine resolution remote sensor products to quantify active-layer thickness at local scales",
+    "date_seen": "2026-12-14",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:5e222f8d8ab0b6db227d767ca57039832e5fa643": {
+    "title": "Application of machine learning method to estimate bending properties of advanced composite elastic system subjected to external mechanical loading",
+    "date_seen": "2026-12-14",
+    "tags": [
+      "general"
+    ]
+  },
+  "s2:5ec6ee6631d6ef24213f6d3897f76c7be40dfa33": {
+    "title": "RETRACTED ARTICLE: Comparing ANI-2x, ANI-1ccx neural networks, force field, and DFT methods for predicting conformational potential energy of organic molecules",
+    "date_seen": "2026-12-14",
+    "tags": [
+      "electrochemistry",
+      "surface",
+      "dft"
+    ]
+  },
+  "s2:603cabee4c1cbb6bd1495e2586fd5dc157c8f82d": {
+    "title": "Enhancing Protein-Ligand Binding Affinity Predictions using Neural Network Potentials",
+    "date_seen": "2026-12-14",
+    "tags": [
+      "electrochemistry",
+      "MLFF"
+    ]
+  },
+  "s2:60a351899c007de0461364e4a5739386a3f5c264": {
+    "title": "QUACE: Symmetrized Molecular Descriptors on a Quantum Circuit",
+    "date_seen": "2026-12-14",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:60ec6e136c61a108c4e46069733d5b2bb72e4454": {
+    "title": "Grand canonical Monte Carlo and deep learning assisted enhanced sampling to characterize the distribution of Mg2+ and influence of the Drude polarizable force field on the stability of folded states of the twister ribozyme.",
+    "date_seen": "2026-12-14",
+    "tags": [
+      "electrochemistry",
+      "constant-potential"
+    ]
+  },
+  "s2:60ff2137f93e163ac4e5c8c2f4573fed02a021ac": {
+    "title": "SuperSalt: equivariant neural network force fields for multicomponent molten salts system",
+    "date_seen": "2026-12-14",
+    "tags": [
+      "electrochemistry",
+      "MLFF",
+      "dft",
+      "generative"
+    ]
   }
 }
