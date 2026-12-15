@@ -13927,5 +13927,84 @@
       "dft",
       "generative"
     ]
+  },
+  "s2:6122d2348725095b974c19d7d5d48eaff2c9ce2a": {
+    "title": "Uncovering Conversion Reaction Mechanism of FeF2 Cathode with Machine Learning Force Field",
+    "date_seen": "2026-12-16",
+    "tags": [
+      "MLFF",
+      "surface",
+      "dft"
+    ]
+  },
+  "s2:615ea417b9b41aaa20071307ec57976eabc79506": {
+    "title": "Atomic diffusion in liquid gallium and gallium-nickel alloys probed by quasielastic neutron scattering and molecular dynamic simulations",
+    "date_seen": "2026-12-16",
+    "tags": [
+      "MLFF",
+      "dft"
+    ]
+  },
+  "s2:62f02b3cba423f52658340cac2a3b073712361e0": {
+    "title": "Decoding Electrochemical Processes of Lithium‐Ion Batteries by Classical Molecular Dynamics Simulations",
+    "date_seen": "2026-12-16",
+    "tags": [
+      "electrochemistry",
+      "surface"
+    ]
+  },
+  "s2:630f06a31ba9d3f7752841f2c89cd06c1c2ce073": {
+    "title": "Multifunctional Sensor Array for User Interaction Based on Dielectric Elastomers with Sputtered Metal Electrodes",
+    "date_seen": "2026-12-16",
+    "tags": [
+      "electrochemistry",
+      "surface"
+    ]
+  },
+  "s2:6338c6432f551b035a9aa3d7a40a228d2606ce35": {
+    "title": "CACHE Challenge #1: targeting the WDR domain of LRRK2, a Parkinson’s Disease associated protein",
+    "date_seen": "2026-12-16",
+    "tags": [
+      "generative"
+    ]
+  },
+  "s2:6392beba7e26c5765b93d6df3edb8575712edda0": {
+    "title": "Artificial Intelligence in Nephrology: Clinical Applications and Challenges",
+    "date_seen": "2026-12-16",
+    "tags": [
+      "general"
+    ]
+  },
+  "s2:63edb9f4c95ec20aad01445a7fc38bdcc332ea65": {
+    "title": "A Haptic-Based Proximity Sensing System for Buried Object in Granular Material",
+    "date_seen": "2026-12-16",
+    "tags": [
+      "general"
+    ]
+  },
+  "s2:63f03dafe78b82501ed4a2545c07a3e295a309f2": {
+    "title": "Ab initio characterization of protein molecular dynamics with AI2BMD",
+    "date_seen": "2026-12-16",
+    "tags": [
+      "electrochemistry",
+      "MLFF",
+      "dft"
+    ]
+  },
+  "s2:6496320a15e6978d528b6d872db7f768cf59e9cc": {
+    "title": "Integrated Study on Methane Activation: Exploring Main Group Frustrated Lewis Pairs through Density Functional Theory, Machine Learning, and Machine-Learned Force Fields.",
+    "date_seen": "2026-12-16",
+    "tags": [
+      "electrochemistry",
+      "catalysis",
+      "dft"
+    ]
+  },
+  "s2:653047aa4257766bed7ed0bcdc9139b368b88ae1": {
+    "title": "Agricultural Robotics: A Comprehensive Review of Applications, Challenges and Future Prospects",
+    "date_seen": "2026-12-16",
+    "tags": [
+      "electrochemistry"
+    ]
   }
 }
