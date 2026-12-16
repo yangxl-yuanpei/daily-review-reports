@@ -14006,5 +14006,81 @@
     "tags": [
       "electrochemistry"
     ]
+  },
+  "s2:6595ee27356347b45170f9d57843a1941dc6fbb5": {
+    "title": "Quasi-Classical Trajectory Calculation of Rate Constants Using an Ab Initio Trained Machine Learning Model (aML-MD) with Multifidelity Data.",
+    "date_seen": "2026-12-16",
+    "tags": [
+      "electrochemistry",
+      "dft"
+    ]
+  },
+  "s2:660c397b8221054484245854d20b65a96c897095": {
+    "title": "Probing Interfacial Degradation in Solid-State Batteries Using Machine Learning Force Fields",
+    "date_seen": "2026-12-16",
+    "tags": [
+      "electrochemistry",
+      "MLFF",
+      "surface"
+    ]
+  },
+  "s2:67bcda2e0d6a554c50e4bc3ed8c26a6db096bb00": {
+    "title": "Network Models of BACE-1 Inhibitors: Exploring Structural and Biochemical Relationships",
+    "date_seen": "2026-12-16",
+    "tags": [
+      "surface"
+    ]
+  },
+  "s2:68adfbfe760deddf8c2af56406cc97d7e4d61a33": {
+    "title": "Exploring Li-Ion Transport Properties of Li3TiCl6: A Machine Learning Molecular Dynamics Study",
+    "date_seen": "2026-12-16",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:6c1236bc2093214a803f7322d845e35c9a611daf": {
+    "title": "Artificial Intelligence: Its Impact in Contemporary Times",
+    "date_seen": "2026-12-16",
+    "tags": [
+      "general"
+    ]
+  },
+  "s2:6c61001a9f2a936230d9d34a2ec4b053994cc8af": {
+    "title": "Dual‐Vacancy‐Engineered ZnIn2S4 Nanosheets for Harnessing Low‐Frequency Vibration Induced Piezoelectric Polarization Coupled with Static Dipole Field to Enhance Photocatalytic H2 Evolution",
+    "date_seen": "2026-12-16",
+    "tags": [
+      "electrochemistry",
+      "catalysis",
+      "dft"
+    ]
+  },
+  "s2:6c7c5050ef4abce957fc7769c9c1a5706a34c289": {
+    "title": "Open-Source High-Speed Flight Surrogate Modeling Framework",
+    "date_seen": "2026-12-16",
+    "tags": [
+      "general"
+    ]
+  },
+  "s2:6de4e270e21779bd607d68711ebeb141780b8359": {
+    "title": "Dielectric tensor of perovskite oxides at finite temperature using equivariant graph neural network potentials",
+    "date_seen": "2026-12-16",
+    "tags": [
+      "electrochemistry",
+      "MLFF"
+    ]
+  },
+  "s2:6e28eae37d3f6335cf4669d035a3efbb8dba59da": {
+    "title": "AI-Enabled Customer Insights: Transforming Marketing and Customer Relationship Management",
+    "date_seen": "2026-12-16",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:6e8a441378688087e5836ab6cbebe0e70ec5c54b": {
+    "title": "Kinetics of orbital ordering in cooperative Jahn-Teller models: Machine-learning enabled large-scale simulations",
+    "date_seen": "2026-12-16",
+    "tags": [
+      "general"
+    ]
   }
 }

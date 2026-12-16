@@ -3,132 +3,133 @@
 ## 📊 统计概览
 
 - 检索源: arXiv (last 24h) + Semantic Scholar (不限日期)
-- 原始候选: 2685 篇（S2: 2684, arXiv: 1）
-- 有效去重后: 1325 篇
+- 原始候选: 3515 篇（S2: 3515, arXiv: 0）
+- 有效去重后: 1863 篇
 - 下载 PDF: 0 篇
 - 实际精读: 5 篇
 
 ## 📑 论文详情（按相关性排序）
 
-### 1. Uncovering Conversion Reaction Mechanism of FeF2 Cathode with Machine Learning Force Field ⭐⭐
+### 1. Quasi-Classical Trajectory Calculation of Rate Constants Using an Ab Initio Trained Machine Learning Model (aML-MD) with Multifidelity Data. ⭐⭐
 
 - **来源:** None
 - **期刊/出处:** arXiv preprint
-- **发布日期:** 2024-11-22
-- **作者:** Jiankun Pu; Venkatasubramanian Viswanathan
-- **摘要（原文）:** In the pursuit of higher energy densities crucial for electrifying the transportation sector, this study employs a machine learning (ML) force field to explore the conversion reaction mechanisms of Li-FeF2 battery cathodes. By leveraging ML, we accelerate simulation times significantly while maintaining the fidelity of traditional ab-initio methods. Our analysis focuses on the cation diffusion pathways and charge transfer processes during battery operation. We specifically investigate how the co...
+- **发布日期:** 2024-04-20
+- **作者:** Zhi-Yu Shi; A. Lele; A. Jasper; S. Klippenstein; Yiguang Ju
+- **摘要（原文）:** Machine learning (ML) provides a great opportunity for the construction of models with improved accuracy in classical molecular dynamics (MD). However, the accuracy of a ML trained model is limited by the quality and quantity of the training data. Generating large sets of accurate ab initio training data can require significant computational resources. Furthermore, inconsistent or incompatible data with different accuracies obtained using different methods may lead to biased or unreliable ML mod...
 - **阅读模式:** 🔍 精读
 - **PDF 状态:** ⚠️ 仅摘要
-- **原文链接:** https://www.semanticscholar.org/paper/6122d2348725095b974c19d7d5d48eaff2c9ce2a
-- **标签:** MLFF, surface, dft
+- **原文链接:** https://www.semanticscholar.org/paper/6595ee27356347b45170f9d57843a1941dc6fbb5
+- **标签:** electrochemistry, dft
 
-### 2. Atomic diffusion in liquid gallium and gallium-nickel alloys probed by quasielastic neutron scattering and molecular dynamic simulations ⭐⭐
+### 2. Probing Interfacial Degradation in Solid-State Batteries Using Machine Learning Force Fields ⭐⭐
 
 - **来源:** None
 - **期刊/出处:** arXiv preprint
-- **发布日期:** 2024-01-15
-- **作者:** A. Shahzad; Fan Yang; J. Steffen; C. Neiss; A. Panchenko et al.
-- **摘要（原文）:** The atomic mobility in liquid pure gallium and a gallium-nickel alloy with 2 at% of nickel is studied experimentally by incoherent quasielastic neutron scattering. The integral diffusion coefficients for all-atom diffusion are derived from the experimental data at different temperatures. DFT-based ab-initio molecular dynamics (MD) is used to find numerically the diffusion coefficient of liquid gallium at different temperatures, and numerical theory results well agree with the experimental findin...
+- **发布日期:** 2024-08-09
+- **作者:** Kwangnam Kim; Su-Yue Yuan; A. Dive; Andrew C. Grieder; N. Adelstein et al.
+- **摘要（原文）:** Solid-state batteries (SSBs) are next-generation energy storage technologies with improved safety and potentially higher energy densities compared to conventional Li-ion batteries, which is enabled by using fast ion-conducting solid electrolytes (SEs). However, practical applications of SSBs are hindered by the electro-chemo-mechanical instabilities at interfaces within the SEs (grain boundaries (GBs)) and between SEs and the electrodes, which deteriorates Li transport and the chemical and mecha...
 - **阅读模式:** 🔍 精读
 - **PDF 状态:** ⚠️ 仅摘要
-- **原文链接:** https://www.semanticscholar.org/paper/615ea417b9b41aaa20071307ec57976eabc79506
-- **标签:** MLFF, dft
+- **原文链接:** https://www.semanticscholar.org/paper/660c397b8221054484245854d20b65a96c897095
+- **标签:** electrochemistry, MLFF, surface
 
-### 3. Decoding Electrochemical Processes of Lithium‐Ion Batteries by Classical Molecular Dynamics Simulations ⭐⭐
+### 3. Network Models of BACE-1 Inhibitors: Exploring Structural and Biochemical Relationships ⭐⭐
 
 - **来源:** None
 - **期刊/出处:** arXiv preprint
-- **发布日期:** 2024-03-19
-- **作者:** Xi Tan; Ming Chen; Jin-Kai Zhang; Shiqi Li; Hua-Jie Zhang et al.
-- **摘要（原文）:** Lithium‐ion batteries (LIBs) have played an essential role in the energy storage industry and dominated the power sources for consumer electronics and electric vehicles. Understanding the electrochemistry of LIBs at the molecular scale is significant for improving their performance, stability, lifetime, and safety. Classical molecular dynamics (MD) simulations could directly capture the atomic and molecular motions and thus provide dynamic insights into the electrochemical processes and ion tran...
+- **发布日期:** 2024-06-23
+- **作者:** Ö. Akgüller; Mehmet Ali Balcı; G. Cioca
+- **摘要（原文）:** This study investigates the clustering patterns of human β-secretase 1 (BACE-1) inhibitors using complex network methodologies based on various distance functions, including Euclidean, Tanimoto, Hamming, and Levenshtein distances. Molecular descriptor vectors such as molecular mass, Merck Molecular Force Field (MMFF) energy, Crippen partition coefficient (ClogP), Crippen molar refractivity (MR), eccentricity, Kappa indices, Synthetic Accessibility Score, Topological Polar Surface Area (TPSA), an...
 - **阅读模式:** 🔍 精读
 - **PDF 状态:** ⚠️ 仅摘要
-- **原文链接:** https://www.semanticscholar.org/paper/62f02b3cba423f52658340cac2a3b073712361e0
-- **标签:** electrochemistry, surface
+- **原文链接:** https://www.semanticscholar.org/paper/67bcda2e0d6a554c50e4bc3ed8c26a6db096bb00
+- **标签:** surface
 
-### 4. Multifunctional Sensor Array for User Interaction Based on Dielectric Elastomers with Sputtered Metal Electrodes ⭐⭐
+### 4. Exploring Li-Ion Transport Properties of Li3TiCl6: A Machine Learning Molecular Dynamics Study ⭐⭐
 
 - **来源:** None
 - **期刊/出处:** arXiv preprint
-- **发布日期:** 2024-12-01
-- **作者:** S. Gratz-Kelly; M. Cerino; D. Philippi; D. Göttel; Sophie Nalbach et al.
-- **摘要（原文）:** The integration of textile-based sensing and actuation elements has become increasingly important across various fields, driven by the growing demand for smart textiles in healthcare, sports, and wearable electronics. This paper presents the development of a small, smart dielectric elastomer (DE)-based sensing array designed for user control input in applications such as human–machine interaction, virtual object manipulation, and robotics. DE-based sensors are ideal for textile integration due t...
+- **发布日期:** 2024-03-02
+- **作者:** S. C. Selvaraj; V. Koverga; A. Ngo
+- **摘要（原文）:** 
+ We performed large-scale molecular dynamics simulations based on a machine-learning force field (MLFF) to investigate the Li-ion transport mechanism in cation-disordered Li3TiCl6 cathode at six different temperatures, ranging from 25°C to 100°C. In this work, the deep neural network method and data generated by ab-initio molecular dynamics (AIMD) simulations were deployed to build a high-fidelity MLFF. Radial distribution functions, Li-ion mean square displacements (MSD), diffusion coefficient...
 - **阅读模式:** 🔍 精读
 - **PDF 状态:** ⚠️ 仅摘要
-- **原文链接:** https://www.semanticscholar.org/paper/630f06a31ba9d3f7752841f2c89cd06c1c2ce073
-- **标签:** electrochemistry, surface
+- **原文链接:** https://www.semanticscholar.org/paper/68adfbfe760deddf8c2af56406cc97d7e4d61a33
+- **标签:** electrochemistry
 
-### 5. CACHE Challenge #1: targeting the WDR domain of LRRK2, a Parkinson’s Disease associated protein ⭐⭐
+### 5. Artificial Intelligence: Its Impact in Contemporary Times ⭐⭐
 
 - **来源:** None
 - **期刊/出处:** arXiv preprint
-- **发布日期:** 2024-08-14
-- **作者:** Feng-Ling Li; S. Ackloo; C. Arrowsmith; Fu-Qiang Ban; C. Barden et al.
-- **摘要（原文）:** The CACHE challenges are a series of prospective benchmarking exercises meant to evaluate progress in the field of computational hit-finding. Here we report the results of the inaugural CACHE #1 challenge in which 23 computational teams each selected up to 100 commercially available compounds that they predicted would bind to the WDR domain of the Parkinson’s disease target LRRK2, a domain with no known ligand and only an apo structure in the PDB. The lack of known binding data and presumably lo...
+- **发布日期:** 2024-03-31
+- **作者:** Atisha Mitra
+- **摘要（原文）:** Abstract: Artificial intelligence (AI) is a force that is transforming industries and reshaping societal norms in a variety of fields. This study paper offers a thorough analysis of the most current developments in artificial intelligence (AI) technology, their uses, and the moral issues raised by their widespread use. The first section of the paper explains the basic ideas and techniques of artificial intelligence (AI), such as machine learning, deep learning, and natural language processing. I...
 - **阅读模式:** 🔍 精读
 - **PDF 状态:** ⚠️ 仅摘要
-- **原文链接:** https://www.semanticscholar.org/paper/6338c6432f551b035a9aa3d7a40a228d2606ce35
-- **标签:** generative
-
-### 6. Artificial Intelligence in Nephrology: Clinical Applications and Challenges ⭐⭐
-
-- **来源:** None
-- **期刊/出处:** arXiv preprint
-- **发布日期:** 2024-11-01
-- **作者:** Prabhat Singh; L. Goyal; D. Mallick; S. Surani; Nayanjyoti Kaushik et al.
-- **摘要（原文）:** Artificial intelligence (AI) is increasingly used in many medical specialties. However, nephrology has lagged in adopting and incorporating machine learning techniques. Nephrology is well positioned to capitalize on the benefits of AI. The abundance of structured clinical data, combined with the mathematical nature of this specialty, makes it an attractive option for AI applications. AI can also play a significant role in addressing health inequities, especially in organ transplantation. It has ...
-- **阅读模式:** 📋 摘要
-- **PDF 状态:** ⚠️ 仅摘要
-- **原文链接:** https://www.semanticscholar.org/paper/6392beba7e26c5765b93d6df3edb8575712edda0
+- **原文链接:** https://www.semanticscholar.org/paper/6c1236bc2093214a803f7322d845e35c9a611daf
 - **标签:** general
 
-### 7. A Haptic-Based Proximity Sensing System for Buried Object in Granular Material ⭐⭐
+### 6. Dual‐Vacancy‐Engineered ZnIn2S4 Nanosheets for Harnessing Low‐Frequency Vibration Induced Piezoelectric Polarization Coupled with Static Dipole Field to Enhance Photocatalytic H2 Evolution ⭐⭐
 
 - **来源:** None
 - **期刊/出处:** arXiv preprint
-- **发布日期:** 2024-11-26
-- **作者:** Ze-Qing Zhang; Ruixing Jia; You-Can Yan; Rui-Hua Han; Shijie Lin et al.
-- **摘要（原文）:** The proximity perception of objects in granular materials is significant, especially for applications like minesweeping. However, due to particles' opacity and complex properties, existing proximity sensors suffer from high costs from sophisticated hardware and high user-cost from unintuitive results. In this paper, we propose a simple yet effective proximity sensing system for underground stuff based on the haptic feedback of the sensor-granules interaction. We study and employ the unique chara...
+- **发布日期:** 2024-07-18
+- **作者:** W. Zhong; Ming-Yuan Hung; Yen-Ting Kuo; Hong-Kang Tian; Chih‐Ning Tsai et al.
+- **摘要（原文）:** This study investigates the impact of In‐ and S‐vacancy concentrations on the photocatalytic activity of non‐centrosymmetric zinc indium sulfide (ZIS) nanosheets for the hydrogen evolution reaction (HER). A positive correlation between the concentrations of dual In and S vacancies and the photocatalytic HER rate over ZIS nanosheets is observed. The piezoelectric polarization, stimulated by low‐frequency vortex vibration to ensure the well‐dispersion of ZIS nanosheets in solution, plays a crucial...
 - **阅读模式:** 📋 摘要
 - **PDF 状态:** ⚠️ 仅摘要
-- **原文链接:** https://www.semanticscholar.org/paper/63edb9f4c95ec20aad01445a7fc38bdcc332ea65
-- **标签:** general
+- **原文链接:** https://www.semanticscholar.org/paper/6c61001a9f2a936230d9d34a2ec4b053994cc8af
+- **标签:** electrochemistry, catalysis, dft
 
-### 8. Ab initio characterization of protein molecular dynamics with AI2BMD ⭐⭐
+### 7. Open-Source High-Speed Flight Surrogate Modeling Framework ⭐⭐
 
 - **来源:** None
 - **期刊/出处:** arXiv preprint
 - **发布日期:** 2024-11-06
-- **作者:** Tong Wang; Xinheng He; Mingyu Li; Yatao Li; R. Bi et al.
-- **摘要（原文）:** Biomolecular dynamics simulation is a fundamental technology for life sciences research, and its usefulness depends on its accuracy and efficiency1, 2–3. Classical molecular dynamics simulation is fast but lacks chemical accuracy4,5. Quantum chemistry methods such as density functional theory can reach chemical accuracy but cannot scale to support large biomolecules6. Here we introduce an artificial intelligence-based ab initio biomolecular dynamics system (AI2BMD) that can efficiently simulate ...
+- **作者:** Tyler E. Korenyi-Both; Nathan J. Falkiewicz; Matthew C. Jones
+- **摘要（原文）:** High-speed flight vehicles, which travel much faster than the speed of sound, are crucial for national defense and space exploration. However, accurately predicting their behavior under numerous, varied flight conditions is a challenge and often prohibitively expensive. The proposed approach involves creating smarter, more efficient machine learning models (also known as surrogate models or meta models) that can fuse data generated from a variety of fidelity levels -- to include engineering meth...
 - **阅读模式:** 📋 摘要
 - **PDF 状态:** ⚠️ 仅摘要
-- **原文链接:** https://www.semanticscholar.org/paper/63f03dafe78b82501ed4a2545c07a3e295a309f2
-- **标签:** electrochemistry, MLFF, dft
+- **原文链接:** https://www.semanticscholar.org/paper/6c7c5050ef4abce957fc7769c9c1a5706a34c289
+- **标签:** general
 
-### 9. Integrated Study on Methane Activation: Exploring Main Group Frustrated Lewis Pairs through Density Functional Theory, Machine Learning, and Machine-Learned Force Fields. ⭐⭐
+### 8. Dielectric tensor of perovskite oxides at finite temperature using equivariant graph neural network potentials ⭐⭐
 
 - **来源:** None
 - **期刊/出处:** arXiv preprint
-- **发布日期:** 2024-06-28
-- **作者:** Ignacio Migliaro; T. Cundari
-- **摘要（原文）:** Frustrated Lewis Pairs (FLP) are an important advance in metal-free catalysis due to their ability to activate a variety of small molecules. Many studies have focused on a very limited sample of Lewis acids and bases. Herein, we disclose an automated exploration algorithm using density functional methods, artificial neural networks (ANNs), and a molecule builder that incentivizes the exploration of favorable FLP space for the activation of methane via two mechanisms: deprotonation and hydride ab...
+- **发布日期:** 2024-12-04
+- **作者:** Alex Kutana; Koki Yoshimochi; R. Asahi
+- **摘要（原文）:** ABSTRACT Atomistic simulations of properties of materials at finite temperatures are computationally demanding and require models that are more efficient than the ab initio approaches. Machine learning (ML) and artificial intelligence (AI) address this issue by enabling accurate models with close to ab initio accuracy. Here, we demonstrate the utility of ML models in capturing properties of realistic materials by performing finite temperature molecular dynamics simulations of perovskite oxides u...
 - **阅读模式:** 📋 摘要
 - **PDF 状态:** ⚠️ 仅摘要
-- **原文链接:** https://www.semanticscholar.org/paper/6496320a15e6978d528b6d872db7f768cf59e9cc
-- **标签:** electrochemistry, catalysis, dft
+- **原文链接:** https://www.semanticscholar.org/paper/6de4e270e21779bd607d68711ebeb141780b8359
+- **标签:** electrochemistry, MLFF
 
-### 10. Agricultural Robotics: A Comprehensive Review of Applications, Challenges and Future Prospects ⭐⭐
+### 9. AI-Enabled Customer Insights: Transforming Marketing and Customer Relationship Management ⭐⭐
 
 - **来源:** None
 - **期刊/出处:** arXiv preprint
-- **发布日期:** 2024-03-15
-- **作者:** Shivendra Singh; Ram Vaishnav; Saurabh Gautam; Somnath Banerjee
-- **摘要（原文）:** Robotics application in agriculture has become a paradigm-shifting field, transforming conventional farming methods to suit the demands of a changing global environment. The many uses of robotics in agriculture, such as autonomous harvesting, weed management, precision farming, and environmental monitoring, are covered in detail in this study. The use of robotic technologies has the potential to improve productivity, maximize the use of available resources, and support sustainable farming method...
+- **发布日期:** 2024-04-18
+- **作者:** Anand Kopare; Ajim Shaikh; J. Sharma; Ganesh Waghmare
+- **摘要（原文）:** The integration of artificial intelligence (AI) into marketing and customer relationship management (CRM) practices has emerged as a transformative force, reshaping the landscape of customer insights. This paper presents a comprehensive framework that harnesses the capabilities of AI to revolutionize how businesses understand, interact, and build relationships with their customers. By leveraging machine learning algorithms and natural language processing, our proposed approach aims to extract nu...
 - **阅读模式:** 📋 摘要
 - **PDF 状态:** ⚠️ 仅摘要
-- **原文链接:** https://www.semanticscholar.org/paper/653047aa4257766bed7ed0bcdc9139b368b88ae1
+- **原文链接:** https://www.semanticscholar.org/paper/6e28eae37d3f6335cf4669d035a3efbb8dba59da
 - **标签:** electrochemistry
+
+### 10. Kinetics of orbital ordering in cooperative Jahn-Teller models: Machine-learning enabled large-scale simulations ⭐⭐
+
+- **来源:** None
+- **期刊/出处:** arXiv preprint
+- **发布日期:** 2024-05-23
+- **作者:** Supriyo Ghosh; Sheng Zhang; Chen Cheng; G. Chern
+- **摘要（原文）:** We present a scalable machine learning (ML) force-field model for the adiabatic dynamics of cooperative Jahn-Teller (JT) systems. Large scale dynamical simulations of the JT model also shed light on the orbital ordering dynamics in colossal magnetoresistance manganites. The JT effect in these materials describes the distortion of local oxygen octahedra driven by a coupling to the orbital degrees of freedom of $e_g$ electrons. An effective electron-mediated interaction between the local JT modes ...
+- **阅读模式:** 📋 摘要
+- **PDF 状态:** ⚠️ 仅摘要
+- **原文链接:** https://www.semanticscholar.org/paper/6e8a441378688087e5836ab6cbebe0e70ec5c54b
+- **标签:** general
 
 ## 💡 今日亮点
 
