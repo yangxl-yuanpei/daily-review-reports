@@ -14082,5 +14082,80 @@
     "tags": [
       "general"
     ]
+  },
+  "s2:6ff1be387e6e3f0297234ae974935665327860fb": {
+    "title": "Learning free-energy equations of state from energy-based diffusion models",
+    "date_seen": "2026-12-17",
+    "tags": [
+      "constant-potential",
+      "surface",
+      "dft"
+    ]
+  },
+  "s2:01ef3770d1c2f459d329989fb8ec2ef0afba2311": {
+    "title": "Enhancement for Wi-Fi Sensor-Based Human Activity Recognition and Edge Computing",
+    "date_seen": "2026-12-17",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:6e932a904343171a113663045815123b43205821": {
+    "title": "Physics-informed Neural Network for Force-free Magnetic Field Extrapolation",
+    "date_seen": "2026-12-17",
+    "tags": [
+      "general"
+    ]
+  },
+  "s2:70094084ac877cfdff374351c185bf0c8e6107ee": {
+    "title": "Global machine learning potentials for molecular crystals.",
+    "date_seen": "2026-12-17",
+    "tags": [
+      "electrochemistry",
+      "dft"
+    ]
+  },
+  "s2:705c28e50b32b4cec3f0c47540d87b26c87af14d": {
+    "title": "Superior Li‐Ion Transport in LiNb0.5Ta0.5Cl6",
+    "date_seen": "2026-12-17",
+    "tags": [
+      "general"
+    ]
+  },
+  "s2:7251698a21e55c45d40d8397ffe72d90af8814ee": {
+    "title": "Development and Characterization of Tactile Capacitive Sensor for Soft Robotics Application",
+    "date_seen": "2026-12-17",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:72d4a918b832354214042b62eb8b26ae45a79e20": {
+    "title": "Divergent Activity Shifts of Tin‐Based Catalysts for Electrochemical CO2 Reduction: pH‐Dependent Behavior of Single‐Atom Versus Polyatomic Structures",
+    "date_seen": "2026-12-17",
+    "tags": [
+      "electrochemistry",
+      "MLFF",
+      "catalysis"
+    ]
+  },
+  "s2:74483353ef26cceaec56afbfddbb192f8b6c4fe6": {
+    "title": "Building an ab initio solvated DNA model using Euclidean neural networks",
+    "date_seen": "2026-12-17",
+    "tags": [
+      "general"
+    ]
+  },
+  "s2:745edff9aa045801be991ef397f909971954fad2": {
+    "title": "Molecular Simulation of Coarse-grained Systems using Machine Learning",
+    "date_seen": "2026-12-17",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:74e29a9607f50afbe78acd15840446dce6992989": {
+    "title": "Binding of Carbon Monoxide to Hemoglobin in an Oxygen Environment: Force Field Development for Molecular Dynamics",
+    "date_seen": "2026-12-17",
+    "tags": [
+      "dft"
+    ]
   }
 }
