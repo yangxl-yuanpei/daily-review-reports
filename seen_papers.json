@@ -14157,5 +14157,81 @@
     "tags": [
       "dft"
     ]
+  },
+  "s2:04d5a80cba9af5ab053c1413a5e0473d7c0bb69c": {
+    "title": "Helium Compression Chamber: An Ab Initio Molecular Dynamics Approach to Chemical Reactions under Pressure.",
+    "date_seen": "2026-12-18",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:765c0413fcde4ba4858a032179d56fdef19d2587": {
+    "title": "MODERN STATE OF APPLICATION OF AI TECHNOLOGIES IN CHEMICAL EDUCATION: PROBLEMS AND APPROACHES",
+    "date_seen": "2026-12-18",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:77016da84fda74b08964bac2f48b12f2da1a71ed": {
+    "title": "Euclidean Fast Attention -- Machine Learning Global Atomic Representations at Linear Cost",
+    "date_seen": "2026-12-18",
+    "tags": [
+      "MLFF"
+    ]
+  },
+  "s2:7857bc408b7adb06356ef394518d7044580bfa4e": {
+    "title": "Tracking Li atoms in real-time with ultra-fast NMR simulations.",
+    "date_seen": "2026-12-18",
+    "tags": [
+      "electrochemistry",
+      "MLFF"
+    ]
+  },
+  "s2:7888bac2b8bb35b755f6e46390738333fb1eb285": {
+    "title": "Speedrunning and path integrals",
+    "date_seen": "2026-12-18",
+    "tags": [
+      "general"
+    ]
+  },
+  "s2:7a46d3df73fe887422783a69a023958b3df9d6c8": {
+    "title": "Task Accuracy Enhancement for a Surgical Macro-Micro Manipulator With Probabilistic Neural Networks and Uncertainty Minimization",
+    "date_seen": "2026-12-18",
+    "tags": [
+      "general"
+    ]
+  },
+  "s2:7a5e2bc24a8c87c5d3a3be64b2905a6159cc4ff1": {
+    "title": "Predict Students’ Performance and Optimize Preparatory Leave: An Integrated Deep Learning and Dynamic Programming Approach",
+    "date_seen": "2026-12-18",
+    "tags": [
+      "general"
+    ]
+  },
+  "s2:7b97feb28cd9f81188cfc9a0cd377cba8d2aa842": {
+    "title": "Developing Cheap but Useful Machine Learning-Based Models for Investigating High-Entropy Alloy Catalysts",
+    "date_seen": "2026-12-18",
+    "tags": [
+      "catalysis",
+      "surface",
+      "dft",
+      "generative"
+    ]
+  },
+  "s2:7c51c9d10666788ac0e55edf9c7d8031df29708e": {
+    "title": "Simulating CO2 diffusivity in rigid and flexible Mg-MOF-74 with machine-learning force fields",
+    "date_seen": "2026-12-18",
+    "tags": [
+      "electrochemistry",
+      "surface"
+    ]
+  },
+  "s2:7d065619b90041af7dcef07219384491f3682c20": {
+    "title": "Ensemble Learning of Machine Learning Force Fields.",
+    "date_seen": "2026-12-18",
+    "tags": [
+      "MLFF",
+      "surface"
+    ]
   }
 }
