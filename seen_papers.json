@@ -14233,5 +14233,79 @@
       "MLFF",
       "surface"
     ]
+  },
+  "s2:6e2be2dcbeaa9e46a94e0305b4d521aacb4ee1b9": {
+    "title": "Accurate and robust prediction of polymer glass transition temperature using neural network charges and unsupervised machine learning",
+    "date_seen": "2026-12-19",
+    "tags": [
+      "generative"
+    ]
+  },
+  "s2:7c898d67ca3c9976f116d4bb354227a30a7c4363": {
+    "title": "FEP Ω: The End of Parameter Tuning",
+    "date_seen": "2026-12-19",
+    "tags": [
+      "generative"
+    ]
+  },
+  "s2:018d963ab843590df9c75344c1fcaa3469f6e138": {
+    "title": "RECRUITSHIELD: INTELLIGENT DEEP LEARNING MODEL FOR SECURING ONLINE JOB MARKETPLACES",
+    "date_seen": "2026-12-19",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:327fbb8edc4d1f1a49265fae850a6cc331cbb3b2": {
+    "title": "Computational Chemistry Of Pyrazole Derivatives: Molecular Modeling, Quantum Mechanical Calculations, And Molecular Dynamics Simulations",
+    "date_seen": "2026-12-19",
+    "tags": [
+      "electrochemistry",
+      "dft"
+    ]
+  },
+  "s2:7e9788f17fa39ba41bd1061d6b01db1aabd57750": {
+    "title": "Performance Assessment of Universal Machine Learning Interatomic Potentials: Challenges and Directions for Materials' Surfaces.",
+    "date_seen": "2026-12-19",
+    "tags": [
+      "electrochemistry",
+      "MLFF",
+      "surface",
+      "dft"
+    ]
+  },
+  "s2:7ebc07168e6b4d3630685b2def9fced2f3ece1d0": {
+    "title": "Deep Learning: A Overview of Theory and Architectures",
+    "date_seen": "2026-12-19",
+    "tags": [
+      "general"
+    ]
+  },
+  "s2:7f6e60dc36c5ecb414eaab8f9273ef8420b44724": {
+    "title": "Mapping Sliding Ferroelectricity in Bulk (PbS)1.11VS2 Crystals",
+    "date_seen": "2026-12-19",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:00c534ccda0f5cceccb34591ec80f84d695179e5": {
+    "title": "Quantitative Analysis of Molecular Transport in the Extracellular Space Using Physics-Informed Neural Network",
+    "date_seen": "2026-12-19",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:00c582cfcbc66afc67f42129973b114473855cf5": {
+    "title": "m6ATM: a deep learning framework for demystifying the m6A epitranscriptome with Nanopore long-read RNA-seq data",
+    "date_seen": "2026-12-19",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:00c8bc74dd9f049f7d7e73f295e60a3fd7011011": {
+    "title": "Enhancing Facial Recognition Accuracy in Low-Light Conditions Using Convolutional Neural Networks",
+    "date_seen": "2026-12-19",
+    "tags": [
+      "electrochemistry"
+    ]
   }
 }
