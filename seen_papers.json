@@ -14307,5 +14307,84 @@
     "tags": [
       "electrochemistry"
     ]
+  },
+  "s2:12d9096fe76750435ca01651a21add192093d9d8": {
+    "title": "Predictive Design of Isothermal Segregation Growth of Graphene on Alloy Substrates",
+    "date_seen": "2026-12-20",
+    "tags": [
+      "catalysis",
+      "surface"
+    ]
+  },
+  "s2:1ed321bb292d8970a6007e3d3c568f33545511e1": {
+    "title": "Lorentz force effects on bioconvective Ree-Eyring nanomaterial flow over a static/dynamic wedge surface: a combined numerical and machine learning approach",
+    "date_seen": "2026-12-20",
+    "tags": [
+      "surface",
+      "generative"
+    ]
+  },
+  "s2:4a7c35b2a25ba06d90d9fd231a56d6fff3790d40": {
+    "title": "DeepScaleMD: A scalable molecular dynamics engine with machine-learned interatomic potentials",
+    "date_seen": "2026-12-20",
+    "tags": [
+      "electrochemistry",
+      "MLFF"
+    ]
+  },
+  "s2:54464e9339bb81a59235a407a5ab9ba634b2305e": {
+    "title": "PILAR: Potential-Informed Local Atomic Representations for Constant-Potential Machine- Learning Force Fields",
+    "date_seen": "2026-12-20",
+    "tags": [
+      "electrochemistry",
+      "dft"
+    ]
+  },
+  "s2:03a77a38f4ebb3cb46228eafe97ea71ec85e27d6": {
+    "title": "Processing-induced microstructural heterogeneity governs potential-dependent pitting evolution in laser powder bed fused duplex stainless steel",
+    "date_seen": "2026-12-20",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:67181a24c478e5511aa0b7f192b2ce7cb27cf6f3": {
+    "title": "Electrocatalytic Ammonia Oxidation: Lessons from Ruthenium Polypyridyl Complexes.",
+    "date_seen": "2026-12-20",
+    "tags": [
+      "electrochemistry",
+      "catalysis"
+    ]
+  },
+  "s2:c7accf62b71b06812a0714862d5e0fd61466c2e8": {
+    "title": "Precision Projection Quantum Monte Carlo for Finite Molecules and Low-Dimensional Materials",
+    "date_seen": "2026-12-20",
+    "tags": [
+      "electrochemistry",
+      "constant-potential"
+    ]
+  },
+  "s2:40874f79dca235685c99e35d778d91c0d332d2c8": {
+    "title": "Mapping Pair Distribution Functions of Zirconium in NaF-ZrF4 Molten Salt from X-ray Absorption Spectroscopy Data via Machine Learning",
+    "date_seen": "2026-12-20",
+    "tags": [
+      "generative"
+    ]
+  },
+  "s2:70998c13892e15582879f1337b580732348fe1a8": {
+    "title": "Engineering Synthetic Zeolites for Enhanced CO2 Capture: Strategies, Synthesis, and Applications",
+    "date_seen": "2026-12-20",
+    "tags": [
+      "electrochemistry",
+      "constant-potential",
+      "surface",
+      "dft"
+    ]
+  },
+  "s2:002b5b77374739795064a36e70e69c6df58a96f2": {
+    "title": "Harnessing Deep Convolutional Neural Networks for Enhanced Breast Cancer Diagnosis",
+    "date_seen": "2026-12-20",
+    "tags": [
+      "electrochemistry"
+    ]
   }
 }
