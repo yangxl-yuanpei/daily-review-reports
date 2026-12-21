@@ -14386,5 +14386,86 @@
     "tags": [
       "electrochemistry"
     ]
+  },
+  "s2:20a2569a7823a0068cc3279e074cc44616ca4f25": {
+    "title": "Research on intelligent computation of thermal transport in quantum materials under multi-physics field coupling conditions",
+    "date_seen": "2026-12-21",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:4307f5b860016738b2217da787f7579f2098200b": {
+    "title": "Multiscale modeling approaches in biomolecular physics",
+    "date_seen": "2026-12-21",
+    "tags": [
+      "general"
+    ]
+  },
+  "s2:00f58f229a1bc98e8cfdcda1a338e663a1eecb18": {
+    "title": "Not all H atoms contribute to low activation barrier diffusion in Ba1.75LiH2.7O0.9",
+    "date_seen": "2026-12-21",
+    "tags": [
+      "electrochemistry",
+      "MLFF",
+      "dft"
+    ]
+  },
+  "s2:020772919a17735bba9cbde6c346b1b9fbddfa12": {
+    "title": "Physically informed neural network potential for a multi-element system",
+    "date_seen": "2026-12-21",
+    "tags": [
+      "electrochemistry",
+      "MLFF",
+      "NQE",
+      "generative"
+    ]
+  },
+  "s2:0262b40eefa6e4ffd677478aa4dad62ee5689d95": {
+    "title": "Automatic Vegetation Loss Detection in MATOPIBA Using MSI/Sentinel-2 Data and a 3D U-Net Convolutional Neural Network",
+    "date_seen": "2026-12-21",
+    "tags": [
+      "electrochemistry",
+      "surface"
+    ]
+  },
+  "s2:027ea523549fb069a2889b50e7ffbfd4c4d384c5": {
+    "title": "One-step hot-press integration of lead-free Ag\n 2\n BiI\n 5\n perovskite optoelectronic synapses for neuromorphic vision systems",
+    "date_seen": "2026-12-21",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:aa64c5ba39633f5dc72aedc3acac90b30ccc7fb4": {
+    "title": "Unraveling Solvent Reorganization and Nuclear Quantum Effects in Electrocatalytic Nitrogen Reduction via Grand Canonical Deep Potential Molecular Simulations.",
+    "date_seen": "2026-12-21",
+    "tags": [
+      "electrochemistry",
+      "NQE",
+      "catalysis",
+      "constant-potential",
+      "surface"
+    ]
+  },
+  "s2:00cda6b2cf0dea5dd0dadceecf47c398a8973b31": {
+    "title": "Employing High-Dimensional RIS Information for RIS-Aided Localization Systems",
+    "date_seen": "2026-12-21",
+    "tags": [
+      "electrochemistry",
+      "surface"
+    ]
+  },
+  "s2:00d03e7ebea94843c80a2bec434aec5021ab6d5c": {
+    "title": "Charting New Frontiers using Transfer Learning in OCT Image Analysis for Retinal Health",
+    "date_seen": "2026-12-21",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:00de842a17dcceecfd445f1b4a442a070ff096ca": {
+    "title": "MuCoCP: a priori chemical knowledge-based multimodal contrastive learning pre-trained neural network for the prediction of cyclic peptide membrane penetration ability",
+    "date_seen": "2026-12-21",
+    "tags": [
+      "electrochemistry"
+    ]
   }
 }
