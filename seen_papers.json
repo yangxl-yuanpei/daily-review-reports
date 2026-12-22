@@ -14467,5 +14467,77 @@
     "tags": [
       "electrochemistry"
     ]
+  },
+  "s2:070831476ba1e35511c7f3b5ae865fcc1b7fb008": {
+    "title": "Capturing Many-Body Effects for Metal Ions in Aqueous Phase through Developing Specialized Machine Learning Force Fields.",
+    "date_seen": "2026-12-22",
+    "tags": [
+      "MLFF"
+    ]
+  },
+  "s2:22d40fc9b7f7623e6794133ebbeb1dde4013ad82": {
+    "title": "Thermodynamic descriptors from molecular dynamics as machine learning features for extrapolable property prediction",
+    "date_seen": "2026-12-22",
+    "tags": [
+      "generative"
+    ]
+  },
+  "s2:00e4bb2fc47236441a825f5b0b0aa209c8ca8b78": {
+    "title": "Machine Learning for Monitoring Vocal Health and Performance of Professional Singers",
+    "date_seen": "2026-12-22",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:00e67abf2a97184b6a2946a22e2247ddd1fca89c": {
+    "title": "AI-Powered Fungal Detection In Dried Chilli: A Deep Learning Approach",
+    "date_seen": "2026-12-22",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:00e85c0a355fae79a5c5d941c15209a27c5761d9": {
+    "title": "MGNN: Moment Graph Neural Network for Universal Molecular Potentials",
+    "date_seen": "2026-12-22",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:00e9b2fa3dc6b93ff79e05f3eca318c9ea382cd5": {
+    "title": "Optimized Deep Learning for Multi-Class Retinal Disease Classification Using ResNet-101",
+    "date_seen": "2026-12-22",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:00ea3ee83b4a705d65889d302adcb0bbb99c8d61": {
+    "title": "UNDERSTANDING LARGE LANGUAGE MODELS: THE FUTURE OF ARTIFICIAL INTELLIGENCE",
+    "date_seen": "2026-12-22",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:00ec5ff8e489e628975d4d712dd011daa5a06d27": {
+    "title": "Image Colorization",
+    "date_seen": "2026-12-22",
+    "tags": [
+      "electrochemistry",
+      "generative"
+    ]
+  },
+  "s2:00ecbf63c1abba9115a999dba23d6657a0e7786e": {
+    "title": "Development of a DNI Forecast Tool Based on Machine Learning for the Smart Operation of a Parabolic Trough Collector System with Thermal Energy Storage",
+    "date_seen": "2026-12-22",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:00f024ecf14efdc8f8dc8ed6ce1ab4f7e375871a": {
+    "title": "GALD-SE: Guided Anisotropic Lightweight Diffusion for Efficient Speech Enhancement",
+    "date_seen": "2026-12-22",
+    "tags": [
+      "electrochemistry",
+      "generative"
+    ]
   }
 }
