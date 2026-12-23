@@ -14539,5 +14539,79 @@
       "electrochemistry",
       "generative"
     ]
+  },
+  "s2:6f7146b3033e7b4b8ec4d105d7ef8b45ad4af37b": {
+    "title": "CloudWatch IDS: Time-Series Anomaly-Based Machine Learning Intrusion Detection for Cloud",
+    "date_seen": "2026-12-23",
+    "tags": [
+      "generative"
+    ]
+  },
+  "s2:0236f2a7be4cf1c363f0fdfa9fb718599328d757": {
+    "title": "Pyrolysis of Phragmites australis (common reed): experimental analysis, thermokinetics and modelling via deep neural networks (DNN)",
+    "date_seen": "2026-12-23",
+    "tags": [
+      "electrochemistry",
+      "catalysis"
+    ]
+  },
+  "s2:f05da1bb0ad3c1e6097998c95beb1ea791d57fd1": {
+    "title": "Quantum-Aware Fifth-Generation High-Dimensional Neural Network Potentials",
+    "date_seen": "2026-12-23",
+    "tags": [
+      "electrochemistry",
+      "MLFF",
+      "surface"
+    ]
+  },
+  "s2:00f1a29d055b8b4e751c548f20750bda914738da": {
+    "title": "High-Resolution Spectrum Reconstruction of Cascaded FBG-FPI Sensor in Resource-Constrained Environments",
+    "date_seen": "2026-12-23",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:00f9f7db7e2092e4a93ae331c07f3de4286b61a9": {
+    "title": "Expressivity of Neural Networks with Random Weights and Learned Biases",
+    "date_seen": "2026-12-23",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:00fc35adad15dc96b212c84f5b8b85943b18571e": {
+    "title": "Enhancing Prediction of Human Traits and Behaviors through Ensemble Learning of Traditional and Novel Resting-State fMRI Connectivity Analyses",
+    "date_seen": "2026-12-23",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:00fd95bc17616695c1c20695d0f157e2ce352220": {
+    "title": "Reliable Medical Data Augmentation for Deep Learning: a Case Study on Breast Cancer Prediction",
+    "date_seen": "2026-12-23",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:00fe7d933ed816d43ea416b171bfa29b3d956c3c": {
+    "title": "A Closed-Loop Brain-Machine Interface SoC Featuring a 0.2μJ/class Multiplexer Based Neural Network",
+    "date_seen": "2026-12-23",
+    "tags": [
+      "electrochemistry",
+      "surface"
+    ]
+  },
+  "s2:00ffcf266403ba1ce8e28bff0fa025f62f9c3dde": {
+    "title": "Hierarchical graph contrastive learning of local and global presentation for multimodal sentiment analysis",
+    "date_seen": "2026-12-23",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:0109c147f1f16eef4aee35e7011ddfc30e92d0a5": {
+    "title": "Analisis Klasifikasi Diagnosa Penyakit Diabetes Melitus Berdasarkan Komparasi Algoritma Supervised Learning",
+    "date_seen": "2026-12-23",
+    "tags": [
+      "electrochemistry"
+    ]
   }
 }
