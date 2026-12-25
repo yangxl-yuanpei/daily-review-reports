@@ -14685,5 +14685,82 @@
     "tags": [
       "electrochemistry"
     ]
+  },
+  "s2:33ae269fb99470683a210de5edacd330454bafb5": {
+    "title": "Adaptive Hydration-Shell ML/MM Simulations Recover Full ML Accuracy in Biomolecular Conformational Description.",
+    "date_seen": "2026-12-25",
+    "tags": [
+      "general"
+    ]
+  },
+  "s2:4b2f709aa82e43e84ab2ddf6fdda0d262622d971": {
+    "title": "A Critical Review of Theoretical Approaches to Compute Ionic Conductivity in Solid-State Electrolytes: The Case Study of Li3YCl6 and Li3YBr6",
+    "date_seen": "2026-12-25",
+    "tags": [
+      "electrochemistry",
+      "dft",
+      "generative"
+    ]
+  },
+  "s2:01584f942ab6589b74847c16f7ef8627b90206c3": {
+    "title": "Artificial intelligence in the reflection of neurophysiological processes of the brain",
+    "date_seen": "2026-12-25",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:e7dd1fdeb08267a96da8b0eeaff4527d02384bb1": {
+    "title": "Electrochemical Methods of Testing Corrosion",
+    "date_seen": "2026-12-25",
+    "tags": [
+      "electrochemistry",
+      "surface"
+    ]
+  },
+  "s2:e3258e9fd7f9fd7e070495c15834a16d10148caf": {
+    "title": "Ligand-Protein Specificity Predictions Using Physics-Based Ligand Docking Scoring Features in a Graph Neural Network.",
+    "date_seen": "2026-12-25",
+    "tags": [
+      "electrochemistry",
+      "constant-potential",
+      "generative"
+    ]
+  },
+  "s2:f6373db03b529b101c0d63179d540ee91306d216": {
+    "title": "Molecular Dynamics Simulation on the Adsorption Behavior of Toluene and Ethyl Acetate and Pore Structure Effects in Activated Carbon Synergistically Regulated by Pyridinic/Pyrrolic Nitrogen",
+    "date_seen": "2026-12-25",
+    "tags": [
+      "constant-potential",
+      "surface"
+    ]
+  },
+  "s2:02e7e5a8653d8c37aa99f5ae5d4d11e46645c859": {
+    "title": "AI-Driven Forensic Image Enhancement",
+    "date_seen": "2026-12-25",
+    "tags": [
+      "electrochemistry",
+      "generative"
+    ]
+  },
+  "s2:da1b94b120eeb3f1383c7122568d9faea850c3cc": {
+    "title": "Horizons in synthetic organic electrochemistry",
+    "date_seen": "2026-12-25",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:2cc50197bde054cb3d0243dcc76e09f6a9ec6e96": {
+    "title": "Author comment: Cloudy with a chance of uncertainty: autoconversion rates forecasting via evidential regression from satellite data — R1/PR6",
+    "date_seen": "2026-12-25",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:5f20ef0cb894d3efd1e94c7353f7195cedc9d0a8": {
+    "title": "AI in Dynamic Budgeting and Forecasting",
+    "date_seen": "2026-12-25",
+    "tags": [
+      "electrochemistry"
+    ]
   }
 }
