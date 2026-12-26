@@ -14762,5 +14762,77 @@
     "tags": [
       "electrochemistry"
     ]
+  },
+  "s2:5a67356c8064399e4c3692bd439786f0984d2f78": {
+    "title": "Quantum-Enhanced Machine-Learned Force Fields: A Hybrid End-to-End Workflow for Precursor Design in Semiconductor Atomic Layer Deposition",
+    "date_seen": "2026-12-26",
+    "tags": [
+      "dft",
+      "generative"
+    ]
+  },
+  "s2:019086e31141b4c61276a75b3c6943f48949bed8": {
+    "title": "When Noise Becomes Useful: A Novel Real-Time Computer Vision Breast Imaging Approach",
+    "date_seen": "2026-12-26",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:02eb1370288f254656f68bd33a80baf58810be22": {
+    "title": "An Ensemble Learning Model for Multi-Type Cancer Prediction in Clinical Diagnostic Decision Support Systems",
+    "date_seen": "2026-12-26",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:736bfde453914a2d4c516f1325ef16f6ab3609a3": {
+    "title": "Role of AI in Predicting and Mitigating Threats: A Comprehensive Review",
+    "date_seen": "2026-12-26",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:011d07cfb51b10fa4fee210cf956527c975961f9": {
+    "title": "Research on Machine Vision Defect Detection Algorithm Based on Deep Learning",
+    "date_seen": "2026-12-26",
+    "tags": [
+      "electrochemistry",
+      "surface"
+    ]
+  },
+  "s2:01218829a0b5fa54737dc1ebda6076313e5e932f": {
+    "title": "ANN-QSAR, Molecular Docking, ADMET Predictions, and Molecular Dynamics Studies of Isothiazole Derivatives to Design New and Selective Inhibitors of HCV Polymerase NS5B",
+    "date_seen": "2026-12-26",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:012219975d2724db4195f4b2f46366c02248a25c": {
+    "title": "Recent Advances in An Optimized Learning Network based Ictal and Interictal States of Automatic Seizure Detection Using Multi-Channel Scalp EEG: A Systematic Review",
+    "date_seen": "2026-12-26",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:01230d0e3cb910cc8efbb89da95a42fbd76246a3": {
+    "title": "Deep Learning-Based Stock Price Prediction Using LSTM Model",
+    "date_seen": "2026-12-26",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:0127158078c376ad83dd6141711e8b5d14f50f65": {
+    "title": "An Associated Random Neural Network Detects Intrusions and Estimates Attack Graphs",
+    "date_seen": "2026-12-26",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:012eb35b92f4559850b3b6fdc38b2c59e26799a9": {
+    "title": "Interpretable cancer cell detection with phonon microscopy using multi-task conditional neural networks for inter-batch calibration",
+    "date_seen": "2026-12-26",
+    "tags": [
+      "electrochemistry"
+    ]
   }
 }
