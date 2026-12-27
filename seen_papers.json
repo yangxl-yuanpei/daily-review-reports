@@ -14834,5 +14834,81 @@
     "tags": [
       "electrochemistry"
     ]
+  },
+  "s2:6d997f730d0f59285bd92763653e949f992158e3": {
+    "title": "Materials potential library for training neuroevolution potentials and scaling molecular dynamics",
+    "date_seen": "2026-12-27",
+    "tags": [
+      "electrochemistry",
+      "surface",
+      "generative"
+    ]
+  },
+  "s2:768e7ecc17eeb74e61b7b304bfabd0370541b18d": {
+    "title": "A Machine Learning Paradigm to Analyze the Three-Dimensional Radiative Non-Axisymmetric Homann Type Stagnation Point Penta-Hybrid Nanofluid Flows",
+    "date_seen": "2026-12-27",
+    "tags": [
+      "generative"
+    ]
+  },
+  "s2:00690faa3e7400a388ebd0eb65560df95cc49fb0": {
+    "title": "Neural Sliding-Mode PID Anti-Swing Control for an Underactuated 3-D Overhead Crane",
+    "date_seen": "2026-12-27",
+    "tags": [
+      "electrochemistry",
+      "MLFF",
+      "surface"
+    ]
+  },
+  "s2:01302ef067c8b7b7b29c3cf682c6923adaaf1c22": {
+    "title": "RAIDER: Rapid, anatomy-independent, deep learning-based PDFF and R2* estimation using magnitude-only signals, dual neural networks and training data distribution design",
+    "date_seen": "2026-12-27",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:01356eb846bf9565fc86a692196fe03dd9d27813": {
+    "title": "Abstract 4483: New drug development opportunities for PARP1",
+    "date_seen": "2026-12-27",
+    "tags": [
+      "electrochemistry",
+      "surface"
+    ]
+  },
+  "s2:0138afe5249194aa1be9ae0e5747667f18a6bfa6": {
+    "title": "Enhanced In-Home Human Activity Recognition Using Multimodal Sensing and Spatiotemporal Machine Learning Architecture",
+    "date_seen": "2026-12-27",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:013da432049d06ff220c61fcf14b3c594fbce867": {
+    "title": "A MultiModal Neural Network Architecture for Document Image Classification",
+    "date_seen": "2026-12-27",
+    "tags": [
+      "electrochemistry",
+      "generative"
+    ]
+  },
+  "s2:013e977d67e1571b52b056014f1062f8e5db20ed": {
+    "title": "Optimization of the YOLOv5 deep learning model for peripheral blood cell detection and recognition",
+    "date_seen": "2026-12-27",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:0141242025dc10fbf4c0b771987f6abda31c5c37": {
+    "title": "Multi-class Breast Cancer Classification Using CNN Features Hybridization",
+    "date_seen": "2026-12-27",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:0142e817afd03e2c5d2180e2919239a73782a6a0": {
+    "title": "Extended Dynamic Mode Decomposition with Invertible Dictionary Learning",
+    "date_seen": "2026-12-27",
+    "tags": [
+      "electrochemistry"
+    ]
   }
 }
