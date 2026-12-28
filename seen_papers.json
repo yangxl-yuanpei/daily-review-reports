@@ -14910,5 +14910,77 @@
     "tags": [
       "electrochemistry"
     ]
+  },
+  "s2:20d0fb508a4e39e0384500a5ea538f98a7a954bd": {
+    "title": "A density based machine learning force field for molecule-molecule nonbonded interactions",
+    "date_seen": "2026-12-28",
+    "tags": [
+      "electrochemistry",
+      "MLFF"
+    ]
+  },
+  "s2:014908dbc90763bf7479fdeead4c9f2564ce640e": {
+    "title": "Inferring redshift and galaxy properties via a multi-task neural net with probabilistic outputs. An application to simulated MOONS spectra",
+    "date_seen": "2026-12-28",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:014d2e39a449c873fcafad9533a9fe321d9d5f24": {
+    "title": "High-Throughput Plot-Level Quantitative Phenotyping Using Convolutional Neural Networks on Very High-Resolution Satellite Images",
+    "date_seen": "2026-12-28",
+    "tags": [
+      "electrochemistry",
+      "generative"
+    ]
+  },
+  "s2:014e0f08db36f05ec790d3a0dd3d4f8a2b8d920f": {
+    "title": "Identifier-Driven Resource Orchestration With Quantum Computing for Differentiated Services in IoT-MMEC Networks",
+    "date_seen": "2026-12-28",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:015332973484260e4fc23fa5507a0d1acb2ff8d2": {
+    "title": "A2Seg: Adversarial Learning with Channel-Wise Attention for Skin Lesion Segmentation",
+    "date_seen": "2026-12-28",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:0158e7966d7b48e82b630fdf0bcd49e941dcfaa1": {
+    "title": "Deep Forest Modeling: An Interpretable Deep Learning Method for Mineral Prospectivity Mapping",
+    "date_seen": "2026-12-28",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:015c9c2aadf5160166deb4b4a2407894f21e14c6": {
+    "title": "AI-Based Pedestrian Detection and Avoidance at Night Using Multiple Sensors",
+    "date_seen": "2026-12-28",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:015e714223d8b4d42b41255b55873a8bffb0e03a": {
+    "title": "Machine Learning Methods Integrated Analysis for Detecting False Distribution Power System Data Injection Attack under High Proportional Renewable Energy Integration",
+    "date_seen": "2026-12-28",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:015f9781ff14975162703fe9c3ed52bddbaf0e81": {
+    "title": "Prior knowledge-guided multilevel graph neural network for tumor risk prediction and interpretation via multi-omics data integration",
+    "date_seen": "2026-12-28",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:0164101b88e306400ad8ba525b51d0690d467571": {
+    "title": "Long Short-Term Memory-Based Feedforward Neural Network Algorithm for Photovoltaic Fault Detection Under Irradiance Conditions",
+    "date_seen": "2026-12-28",
+    "tags": [
+      "electrochemistry"
+    ]
   }
 }
