@@ -15055,5 +15055,86 @@
       "electrochemistry",
       "generative"
     ]
+  },
+  "s2:29db5c3dfad7b27d11e2bd651a45f0ac8611b3e6": {
+    "title": "Constant-Potential Machine Learning Force Field with Explicit Charging Response",
+    "date_seen": "2026-12-30",
+    "tags": [
+      "electrochemistry",
+      "MLFF",
+      "surface",
+      "dft"
+    ]
+  },
+  "s2:39a4f3c22e2609e5c4c3628d0caac60e4abc2765": {
+    "title": "Suppressing Long-Range Metal-Induced Spin Quenching in Molecular Spin Heterostructures",
+    "date_seen": "2026-12-30",
+    "tags": [
+      "electrochemistry",
+      "surface",
+      "dft"
+    ]
+  },
+  "s2:6f4a47a2a9a63e810b7820ab45424ecc2a9993ac": {
+    "title": "Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space",
+    "date_seen": "2026-12-30",
+    "tags": [
+      "generative"
+    ]
+  },
+  "s2:026234bacb70e5204e313ff5bd23614f19234fdb": {
+    "title": "Cryptic Binding Pockets in Proteins: Integrating Artificial Intelligence, Molecular Dynamics, and Structure-Guided Drug Discovery",
+    "date_seen": "2026-12-30",
+    "tags": [
+      "electrochemistry",
+      "generative"
+    ]
+  },
+  "s2:f63862b58a5d98180377a28e4d42d5fa388b9df9": {
+    "title": "CAGE: Neural Density Functionals for Adsorption in Porous Materials",
+    "date_seen": "2026-12-30",
+    "tags": [
+      "electrochemistry",
+      "constant-potential",
+      "surface",
+      "dft"
+    ]
+  },
+  "s2:67d092617fc2ecd7f469ddbfa7ccd940dca4bd47": {
+    "title": "LLaMP: Large Language Model Made Powerful for High-fidelity Materials Knowledge Retrieval and Distillation",
+    "date_seen": "2026-12-30",
+    "tags": [
+      "surface",
+      "generative"
+    ]
+  },
+  "s2:0189ee95eb124b61e7d2c0f42bebf0dac90e0b0f": {
+    "title": "Comparison and Performance Analysis of Machine Learning Models in Vehicle Recognition",
+    "date_seen": "2026-12-30",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:018a68f859f3e8cdaed51fa89be4602def23d3f4": {
+    "title": "Digital Inclusion and Culture: Training LLaMA-2 to Empower Kichwa Communities",
+    "date_seen": "2026-12-30",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:018b15656b3233cbc7b074226f8a10ffd7e74563": {
+    "title": "Runtime Analysis of Population-based Evolutionary Neural Architecture Search for a Binary Classification Problem",
+    "date_seen": "2026-12-30",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:019bafe203db4038f1a7ded1e7f81cfb3473d530": {
+    "title": "MHAGuideNet: a 3D pre-trained guidance model for Alzheimer’s Disease diagnosis using 2D multi-planar sMRI images",
+    "date_seen": "2026-12-30",
+    "tags": [
+      "electrochemistry",
+      "generative"
+    ]
   }
 }
