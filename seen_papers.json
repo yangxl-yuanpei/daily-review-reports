@@ -15136,5 +15136,77 @@
       "electrochemistry",
       "generative"
     ]
+  },
+  "s2:01302d472c06d289f46db7e0e3c7e5c76ba64199": {
+    "title": "Enhancing Explainability in Artificial Intelligence for Glaucoma Detection: Application of the ERIC Explainable Artificial Intelligence Framework",
+    "date_seen": "2026-12-31",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:02c763a4f64f89c09c53acff6da08337a161cb7e": {
+    "title": "Development of a Data-Driven Expert System for Probabilistic Crop Recommendation Using Environmental and Soil Nutrients Profiling",
+    "date_seen": "2026-12-31",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:7e96b018b9d512d743262ab9d1b09e2e91b3e10c": {
+    "title": "Computational Screening of Metal-Organic Frameworks for Carbon Capture: Insights from Flue Gas and Direct Air Capture Condition",
+    "date_seen": "2026-12-31",
+    "tags": [
+      "electrochemistry",
+      "constant-potential",
+      "surface"
+    ]
+  },
+  "s2:019e3069e7c01d198a4ecc5891fc0ce77800264b": {
+    "title": "A Systematic Review of Diagnosis and Prognostication Techniques for Brain Ventriculomegaly Using Deep Learning",
+    "date_seen": "2026-12-31",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:01a35c75721650182fce1c3ea39ab0911211fdbd": {
+    "title": "Large Language Models Meet Graph Neural Networks: A Perspective of Graph Mining",
+    "date_seen": "2026-12-31",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:01a8eb6f5cecf7067bbaef48adb72cea9de584e3": {
+    "title": "Navigation Techniques and Algorithms for Mobile Robots and Automated Guided Vehicles",
+    "date_seen": "2026-12-31",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:01b22956edae48d23b2a2401d34ee590edf0d0ef": {
+    "title": "Hybrid Graph Neural Networks with LSTM Attention Mechanism for Recommendation Systems in MOOCs",
+    "date_seen": "2026-12-31",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:01bc2507197a2f49dc730c89425de774d35acd2b": {
+    "title": "INNS: A Logical Prediction of Crime Activities against Women Harassment by using Intensive Neural Network Strategy",
+    "date_seen": "2026-12-31",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:01bc2ff3ef9a744a571631907209d47216dd8e6f": {
+    "title": "Study of Acoustic Emission Signal Noise Attenuation Based on Unsupervised Skip Neural Network",
+    "date_seen": "2026-12-31",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:01bd3d4a0cb9c3b82b3a0d8dac3543c335ffe8bf": {
+    "title": "Deep learning for quantification of myocardial scar and microvascular obstruction in late gadolinium enhancement cardiovascular magnetic resonance images",
+    "date_seen": "2026-12-31",
+    "tags": [
+      "electrochemistry"
+    ]
   }
 }
