@@ -15208,5 +15208,83 @@
     "tags": [
       "electrochemistry"
     ]
+  },
+  "s2:10be4ad5d6b8809f04d8027a99cb2b9af3676de7": {
+    "title": "Physics-informed learning of molecular mechanics force fields from first principles",
+    "date_seen": "2027-01-01",
+    "tags": [
+      "surface"
+    ]
+  },
+  "s2:2830c1f1d78f34ae6da7af77b9af7232df07f537": {
+    "title": "Neural potential functional theory for self-consistent electron densities, energies, and forces without orbitals",
+    "date_seen": "2027-01-01",
+    "tags": [
+      "electrochemistry",
+      "dft"
+    ]
+  },
+  "s2:5ac9fbf68148d5f2925cb25e6f634d19f7ff4768": {
+    "title": "Advanced Manufacturing of Solid Polymer Electrolytes: From Chemical Synthesis to Extreme Structural Processing",
+    "date_seen": "2027-01-01",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:0d8f8898a50f95431d8eb3d9caeafd09a9961bfd": {
+    "title": "Application of ML algorithms to predict the effective fracture toughness of several types of concrete",
+    "date_seen": "2027-01-01",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:b7d806a581693db047ba5d63c95bc62f14d9c66f": {
+    "title": "Heat and Mass Transfer of Boundary Layer Jeffrey Ternary Hybrid Nanofluid Flow Over Porous Wedge With Surface‐Catalysed Chemical Reactions: An ANFIS Model",
+    "date_seen": "2027-01-01",
+    "tags": [
+      "surface",
+      "generative"
+    ]
+  },
+  "s2:f61aa289bdafe7902580ce49981f334056079c6f": {
+    "title": "The emergence of machine learning force fields in drug design",
+    "date_seen": "2027-01-01",
+    "tags": [
+      "electrochemistry",
+      "MLFF"
+    ]
+  },
+  "s2:ad1a3971690df2cbe21da500d27c441cb83d86f4": {
+    "title": "Quasi-classical Trajectory Calculation of Rate Constants Using Ab-initio Trained Machine Learning Force Field (aML-MD)",
+    "date_seen": "2027-01-01",
+    "tags": [
+      "MLFF"
+    ]
+  },
+  "s2:ed1842a947f5168d3088317565e217f444779b0f": {
+    "title": "Active machine learning model for the dynamic simulation and growth mechanisms of carbon on metal surface",
+    "date_seen": "2027-01-01",
+    "tags": [
+      "electrochemistry",
+      "MLFF",
+      "catalysis",
+      "surface"
+    ]
+  },
+  "s2:81709dbb4cb6ecdb0632cd5e5edf84993a96b101": {
+    "title": "Phase discovery with active learning: Application to structural phase transitions in equiatomic NiTi",
+    "date_seen": "2027-01-01",
+    "tags": [
+      "dft",
+      "active-learning"
+    ]
+  },
+  "s2:d309ac3ebe1411274ca1a8085489941b24989589": {
+    "title": "Molecular Gas-Phase Conformational Ensembles",
+    "date_seen": "2027-01-01",
+    "tags": [
+      "electrochemistry",
+      "generative"
+    ]
   }
 }
