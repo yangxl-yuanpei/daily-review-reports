@@ -15286,5 +15286,87 @@
       "electrochemistry",
       "generative"
     ]
+  },
+  "s2:52af1aff5555f91370d08c0746ff56d7ffdb4cae": {
+    "title": "Machine Learning for Materials Property Prediction: A Critical Survey",
+    "date_seen": "2027-01-02",
+    "tags": [
+      "generative"
+    ]
+  },
+  "s2:5ae2769d7247472b7e32dfed673fc18202327de8": {
+    "title": "Learning Molecular Responses to Local and Long-Range Electrostatic Environments for Multiscale Simulation",
+    "date_seen": "2027-01-02",
+    "tags": [
+      "electrochemistry"
+    ]
+  },
+  "s2:10b1acde8cd3025f6b447fae0d2624644a746aef": {
+    "title": "Potential and coverage-dependent Pt nanoparticle kinetic modeling for deuterium evolution reactions",
+    "date_seen": "2027-01-02",
+    "tags": [
+      "electrochemistry",
+      "catalysis",
+      "surface"
+    ]
+  },
+  "s2:d147f2e448569a897349ced387c9ae277f24a714": {
+    "title": "Donor-π-acceptor polarization enables dual reactive oxygen species production in anthracene-lanthanide MOFs for additive-free aerobic photocatalysis.",
+    "date_seen": "2027-01-02",
+    "tags": [
+      "catalysis",
+      "constant-potential"
+    ]
+  },
+  "s2:02385d60cca9afaf494f5e0c9f5428be8c22ae97": {
+    "title": "Semi-empirical supported, Ab initio derived thermodynamic properties for ClO2 and its sub and extended species, applied in water treatment cycles",
+    "date_seen": "2027-01-02",
+    "tags": [
+      "constant-potential"
+    ]
+  },
+  "s2:03c1364db44a0ca72586ff48f5591ed14d7676c4": {
+    "title": "Multiscale Analysis of CO2 Adsorption Mechanisms on Porous Carbon: An Investigation into the Impact of Intrinsic Defects and Pore Size.",
+    "date_seen": "2027-01-02",
+    "tags": [
+      "electrochemistry",
+      "constant-potential",
+      "surface",
+      "dft"
+    ]
+  },
+  "s2:0a0160466b62e00db67d41ec4f1a67f9958c012c": {
+    "title": "Machine learning insights into predicting biogas separation in metal-organic frameworks",
+    "date_seen": "2027-01-02",
+    "tags": [
+      "constant-potential"
+    ]
+  },
+  "s2:0cef4fafb8f2f9ed6870c1f54248e0cd1cfd403b": {
+    "title": "Machine learning demonstrates the impact of proton transfer and solvent dynamics on CO2 capture in liquid ammonia",
+    "date_seen": "2027-01-02",
+    "tags": [
+      "electrochemistry",
+      "surface"
+    ]
+  },
+  "s2:0ece67b69332ef3f6341441d6fbe6a3454fb3b90": {
+    "title": "Do the Hydrogen Evolution Reaction and Oxygen Reduction Reaction Really Need To Be Suppressed in O2-Tolerant CO2 Electroreduction Catalyzed by DAE-BPy-CoPor and Co-TAPP?",
+    "date_seen": "2027-01-02",
+    "tags": [
+      "electrochemistry",
+      "catalysis",
+      "constant-potential",
+      "dft"
+    ]
+  },
+  "s2:173bf5957a28ca76aabbbccb8abc726b5086509b": {
+    "title": "Towards Rational Design of Confined Catalysis in Carbon Nanotube by Machine Learning and Grand Canonical Monte Carlo Simulations.",
+    "date_seen": "2027-01-02",
+    "tags": [
+      "electrochemistry",
+      "catalysis",
+      "constant-potential"
+    ]
   }
 }
